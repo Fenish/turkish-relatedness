@@ -1,0 +1,1316 @@
+# a	b	grade	gold	type  (grade 0-3; gold = label in gold/pairs.tsv; look-alike = yazım/ses benzeri ilgisiz)
+alarm	uyanmak	3		
+altın	değerli	3		
+ambulans	hasta	3		
+amca	dayı	3		
+ampul	ışık	3		
+anahtar	kilit	3	gold:1	
+anne	baba	3	gold:1	
+anne	bebek	3	gold:1	
+araba	benzin	3	gold:1	
+araba	direksiyon	3	gold:1	
+araba	tekerlek	3	gold:1	
+araba	yol	3	gold:1	
+araba	şoför	3	gold:1	
+arı	bal	3	gold:1	
+arı	kovan	3	gold:1	
+arı	petek	3		
+asansör	kat	3	gold:1	
+aslan	kükremek	3		
+aslan	yele	3	gold:1	
+astronot	uzay	3		
+at	ahır	3	gold:1	
+at	eyer	3	gold:1	
+at	nal	3	gold:1	
+ateş	alev	3		
+ateş	odun	3	gold:1	
+ateş	yanmak	3		
+avukat	mahkeme	3	gold:1	
+ay	gece	3	gold:1	
+ayakkabı	ayak	3	gold:1	
+ayakkabı	çorap	3	gold:1	
+ayna	yüz	3	gold:1	
+ağaç	dal	3	gold:1	
+ağaç	gövde	3		
+ağaç	orman	3	gold:1	
+ağaç	yaprak	3	gold:1	
+aşçı	yemek	3	gold:1	
+bacak	diz	3	gold:1	
+bakkal	market	3	gold:1	
+balon	şişirmek	3		
+balık	akvaryum	3	gold:1	
+balık	deniz	3	gold:1	
+balık	olta	3	gold:1	
+bank	oturmak	3		
+banyo	duş	3	gold:1	
+banyo	havlu	3	gold:1	
+banyo	sabun	3	gold:1	
+bardak	su	3	gold:1	
+basketbol	pota	3	gold:1	
+battaniye	sıcak	3		
+bavul	yolculuk	3		
+bayram	şeker	3		
+bebek	biberon	3	gold:1	
+berber	saç	3	gold:1	
+bilgisayar	fare	3	gold:1	
+bilgisayar	klavye	3	gold:1	
+bisiklet	pedal	3	gold:1	
+bulut	gökyüzü	3	gold:1	
+buz	soğuk	3	gold:1	
+buzdolabı	soğuk	3	gold:1	
+büyücü	sihir	3		
+bıçak	kesmek	3	gold:1	
+bıçak	mutfak	3		
+bıçak	çatal	3	gold:1	
+cadı	süpürge	3	gold:1	
+ceket	palto	3		
+cetvel	çizgi	3		
+davul	vurmak	3		
+dağ	tırmanmak	3		
+dağ	zirve	3	gold:1	
+dede	nine	3	gold:1	
+dedektif	suç	3		
+deniz	dalga	3	gold:1	
+deniz	plaj	3	gold:1	
+diş	doktor	3	gold:1	
+diş	fırça	3	gold:1	
+dolap	giysi	3		
+domates	salata	3	gold:1	
+domates	salça	3	gold:1	
+dondurma	külah	3	gold:1	
+dondurma	soğuk	3	gold:1	
+doğum	gün	3		
+doğum	günü	3		
+doğum	pasta	3	gold:1	
+duvar	tuğla	3	gold:1	
+düğün	damat	3	gold:1	
+düğün	gelin	3	gold:1	
+ejderha	ateş	3		
+ekmek	fırın	3	gold:1	
+eldiven	el	3	gold:1	
+elma	ağaç	3	gold:1	
+elmas	yüzük	3		
+ev	oda	3	gold:1	
+fabrika	işçi	3	gold:1	
+fare	peynir	3	gold:1	
+fil	hortum	3	gold:1	
+film	sinema	3	gold:1	
+fotoğraf	kamera	3	gold:1	
+futbol	kale	3	gold:1	
+futbol	top	3	gold:1	
+fırıncı	ekmek	3		
+gazete	haber	3	gold:1	
+gelin	damat	3	gold:1	
+gemi	kaptan	3	gold:1	
+gemi	liman	3	gold:1	
+gezegen	güneş	3		
+gitar	tel	3	gold:1	
+göl	su	3	gold:1	
+göz	bakmak	3	gold:1	
+göz	gözlük	3	gold:1	
+gözlük	cam	3	gold:1	
+gözlük	güneş	3		
+gül	diken	3	gold:1	
+güneş	gündüz	3	gold:1	
+güneş	sıcak	3	gold:1	
+hakem	düdük	3	gold:1	
+halı	yer	3	gold:1	
+harita	yol	3	gold:1	
+hasta	doktor	3	gold:1	
+hastane	doktor	3	gold:1	
+hastane	hemşire	3	gold:1	
+hayalet	korku	3	gold:1	
+hayvan	veteriner	3		
+hazine	sandık	3	gold:1	
+hediye	paket	3	gold:1	
+horoz	öttürmek	3		
+hırsız	çalmak	3	gold:1	
+ilaç	eczane	3	gold:1	
+inek	ahır	3	gold:1	
+inek	süt	3	gold:1	
+itfaiye	yangın	3		
+kahve	fincan	3	gold:1	
+kale	kaleci	3		
+kale	sur	3	gold:1	
+kalem	defter	3	gold:1	
+kalem	kalemtıraş	3		
+kalem	silgi	3	gold:1	
+kamp	çadır	3		
+kapı	anahtar	3	gold:1	
+kapı	kilit	3	gold:1	
+kar	kardan	3		
+kar	kızak	3		
+kar	kış	3	gold:1	
+kardan	adam	3		
+kardeş	abla	3	gold:1	
+kart	oyun	3		
+kasap	et	3	gold:1	
+kaydırak	park	3		
+kebap	et	3	gold:1	
+kedi	miyav	3	gold:1	
+kedi	tüy	3	gold:1	
+kedi	yavru	3	gold:1	
+kelebek	kanat	3		
+kelebek	koza	3		
+kitap	okumak	3	gold:1	
+kitap	sayfa	3	gold:1	
+klavye	tuş	3	gold:1	
+kol	dirsek	3	gold:1	
+koltuk	oturmak	3	gold:1	
+konfeti	kutlama	3		
+korsan	gemi	3	gold:1	
+korsan	hazine	3	gold:1	
+koşu	spor	3	gold:1	
+kral	kraliçe	3	gold:1	
+kral	saray	3	gold:1	
+kral	taç	3	gold:1	
+kulaklık	kulak	3	gold:1	
+kuğu	göl	3		
+kuş	kanat	3		
+kuş	yuva	3	gold:1	
+köpek	havlamak	3		
+köpek	kemik	3	gold:1	
+köpek	tasma	3	gold:1	
+kılıç	kın	3		
+lamba	ışık	3	gold:1	
+lastik	tekerlek	3	gold:1	
+lego	yapı	3		
+limon	ekşi	3		
+mahkeme	hakim	3	gold:1	
+makarna	sos	3		
+market	alışveriş	3	gold:1	
+masa	sandalye	3	gold:1	
+maymun	muz	3	gold:1	
+mayo	deniz	3		
+mektup	postane	3		
+mektup	zarf	3	gold:1	
+merdiven	basamak	3		
+meyve	elma	3	gold:1	
+meyve	manav	3	gold:1	
+meyve	portakal	3	gold:1	
+mum	alev	3		
+mutfak	ocak	3	gold:1	
+mutfak	yemek	3		
+muz	kabuk	3		
+muz	sarı	3	gold:1	
+müzik	şarkı	3	gold:1	
+nehir	su	3	gold:1	
+oda	yatak	3	gold:1	
+okul	ders	3	gold:1	
+okul	öğrenci	3	gold:1	
+okul	öğretmen	3	gold:1	
+olta	balıkçı	3	gold:1	
+otobüs	durak	3		
+para	banka	3	gold:1	
+para	cüzdan	3	gold:1	
+park	bank	3		
+pasta	mum	3	gold:1	
+patates	kızartma	3	gold:1	
+pazar	sebze	3	gold:1	
+pencere	cam	3	gold:1	
+pencere	perde	3	gold:1	
+peynir	süt	3	gold:1	
+piyano	tuş	3	gold:1	
+plaj	kum	3	gold:1	
+polis	karakol	3	gold:1	
+polis	suç	3	gold:1	
+prens	prenses	3	gold:1	
+pusula	yön	3	gold:1	
+puzzle	parça	3		
+raket	tenis	3	gold:1	
+resim	boya	3	gold:1	
+resim	fırça	3		
+restoran	garson	3	gold:1	
+robot	makine	3	gold:1	
+rüzgar	esmek	3		
+saat	kol	3	gold:1	
+saat	zaman	3	gold:1	
+sabun	köpük	3	gold:1	
+salıncak	park	3		
+satranç	şah	3		
+saç	kuaför	3	gold:1	
+saç	tarak	3	gold:1	
+sinema	bilet	3	gold:1	
+sonbahar	yaprak	3	gold:1	
+spor	antrenman	3		
+su	içmek	3	gold:1	
+su	şişe	3	gold:1	
+sınıf	öğrenci	3	gold:1	
+tabak	yemek	3	gold:1	
+tahta	tebeşir	3	gold:1	
+takvim	gün	3		
+tavla	zar	3		
+tavuk	civciv	3	gold:1	
+tavuk	kümes	3	gold:1	
+tavuk	yumurta	3	gold:1	
+tavşan	havuç	3	gold:1	
+tekne	deniz	3	gold:1	
+telefon	arama	3	gold:1	
+telefon	aramak	3		
+telefon	mesaj	3	gold:1	
+televizyon	ekran	3	gold:1	
+televizyon	kanal	3	gold:1	
+televizyon	kumanda	3	gold:1	
+tencere	kapak	3		
+tencere	ocak	3	gold:1	
+terlik	ayak	3	gold:1	
+terzi	dikmek	3	gold:1	
+tiyatro	sahne	3	gold:1	
+top	oyun	3		
+trafik	ışık	3		
+tren	istasyon	3	gold:1	
+tren	ray	3	gold:1	
+tuz	biber	3	gold:1	
+tünel	dağ	3		
+uzay	gezegen	3		
+uzay	roket	3		
+uzaylı	uzay	3		
+uçak	havalimanı	3		
+uçak	pilot	3	gold:1	
+vampir	kan	3		
+yatak	uyku	3	gold:1	
+yatak	yastık	3	gold:1	
+yatak	yorgan	3	gold:1	
+yaz	sıcak	3	gold:1	
+yağmur	bulut	3	gold:1	
+yağmur	şemsiye	3	gold:1	
+yelken	rüzgar	3	gold:1	
+yüzme	havuz	3	gold:1	
+yüzük	evlilik	3	gold:1	
+yüzük	parmak	3	gold:1	
+yılan	zehir	3	gold:1	
+yıldız	gece	3	gold:1	
+yıldız	gökyüzü	3	gold:1	
+zeytin	yağ	3	gold:1	
+zil	çalmak	3		
+çanta	okul	3	gold:1	
+çatal	kaşık	3	gold:1	
+çatal	tabak	3	gold:1	
+çatı	ev	3	gold:1	
+çay	bardak	3	gold:1	
+çay	demlik	3	gold:1	
+çay	şeker	3	gold:1	
+çaydanlık	çay	3	gold:1	
+çekmece	dolap	3		
+çikolata	kakao	3	gold:1	
+çiçek	gül	3	gold:1	
+çiçek	lale	3	gold:1	
+çocuk	oyuncak	3	gold:1	
+çorba	kaşık	3	gold:1	
+ördek	göl	3	gold:1	
+şapka	baş	3		
+şarkı	şarkıcı	3	gold:1	
+şeker	tatlı	3	gold:1	
+şelale	su	3	gold:1	
+şömine	ateş	3		
+şövalye	kılıç	3	gold:1	
+ada	deniz	2	gold:1	
+altın	yüzük	2	gold:1	
+alışveriş	sepet	2		
+alışveriş	çanta	2		
+ameliyat	doktor	2		
+anahtar	ev	2		
+anne	çocuk	2	gold:1	
+armut	ağaç	2		
+arı	iğne	2	gold:1	
+arı	çiçek	2		
+asker	üniforma	2		
+aslan	kral	2	gold:1	
+aslan	orman	2	gold:1	
+aslan	safari	2		
+at	binmek	2		
+at	yarış	2		
+at	çiftlik	2		
+ateş	duman	2		
+ateş	hasta	2		
+ay	dolunay	2		
+ay	yıldız	2	gold:1	
+ayakkabı	bağcık	2		
+ayna	banyo	2	gold:1	
+ayı	bal	2	gold:1	
+ağaç	kök	2	gold:1	
+ağaç	meyve	2	gold:1	
+badem	kuruyemiş	2		
+balon	doğum	2		
+balon	gün	2		
+balık	balıkçı	2	gold:1	
+balık	tava	2		
+balık	tekne	2		
+balık	yüzgeç	2	gold:1	
+banka	hesap	2	gold:1	
+banka	kredi	2	gold:1	
+banyo	musluk	2		
+bardak	içmek	2		
+basketbol	maç	2		
+basketbol	top	2	gold:1	
+bavul	tatil	2		
+bavul	valiz	2		
+bayrak	ülke	2		
+bayram	hediye	2		
+bebek	beşik	2		
+biber	acı	2	gold:1	
+bilgisayar	ekran	2	gold:1	
+bilgisayar	internet	2		
+bira	kadeh	2		
+bisiklet	tekerlek	2	gold:1	
+bisiklet	yol	2		
+bisküvi	çay	2	gold:1	
+boks	ring	2		
+bomba	patlamak	2		
+bozuk	para	2	gold:1	
+bozuk	saat	2		
+bulut	hava	2		
+buzdolabı	yemek	2		
+ceket	cep	2	gold:1	
+ceket	giymek	2		
+ceviz	kabuk	2		
+dans	müzik	2	gold:1	
+dağ	yamaç	2		
+defter	ödev	2		
+deniz	gemi	2	gold:1	
+deniz	sahil	2		
+deniz	tatil	2	gold:1	
+diş	ağrı	2	gold:1	
+diş	macun	2	gold:1	
+doktor	hemşire	2	gold:1	
+doktor	ilaç	2	gold:1	
+domates	sebze	2	gold:1	
+dondurma	yaz	2	gold:1	
+doğum	bebek	2	gold:1	
+doğum	hediye	2	gold:1	
+doğum	mum	2		
+döner	ekmek	2		
+düğün	pasta	2		
+düğün	yüzük	2		
+ekmek	bakkal	2	gold:1	
+ekmek	peynir	2	gold:1	
+ekmek	un	2	gold:1	
+elbise	dolap	2		
+elma	kırmızı	2	gold:1	
+elmas	değerli	2		
+ev	aile	2		
+ev	bahçe	2	gold:1	
+ev	mutfak	2	gold:1	
+fatura	ödemek	2		
+fil	fildişi	2	gold:1	
+fil	safari	2		
+fil	sirk	2		
+film	oyuncu	2	gold:1	
+film	yönetmen	2	gold:1	
+fiyat	etiket	2		
+fotoğraf	albüm	2	gold:1	
+futbol	maç	2	gold:1	
+futbol	stadyum	2	gold:1	
+fındık	çikolata	2		
+fırın	pişirmek	2		
+garson	tepsi	2		
+gazete	yazar	2		
+gemi	yolcu	2		
+gezegen	dünya	2		
+gitar	şarkı	2		
+göl	balık	2		
+göz	kirpik	2	gold:1	
+gül	koku	2		
+güneş	yaz	2	gold:1	
+hamburger	sandviç	2		
+hapishane	hırsız	2		
+hasta	hastane	2	gold:1	
+hasta	yatak	2		
+hastane	ameliyat	2		
+hastane	ilaç	2		
+hava	sıcaklık	2		
+hava	yağmur	2	gold:1	
+hayvan	hayvanat	2		
+hayvan	yem	2		
+hayvan	çiftlik	2		
+hazine	harita	2		
+hediye	gün	2		
+hediye	kutu	2		
+heykel	müze	2		
+hırsız	polis	2	gold:1	
+ilaç	hasta	2	gold:1	
+ilaç	kutu	2		
+inek	buzağı	2		
+inek	ot	2	gold:1	
+inek	çiftlik	2	gold:1	
+itfaiye	hortum	2		
+itfaiye	su	2		
+işçi	iş	2		
+kahve	kafe	2		
+kahve	sütlü	2		
+kale	tarih	2		
+kale	şövalye	2		
+kalem	yazmak	2		
+kamera	video	2	gold:1	
+kamp	ateş	2		
+kamp	orman	2		
+kaplumbağa	yavaş	2		
+kapı	ev	2	gold:1	
+kapı	zil	2	gold:1	
+kar	dağ	2		
+kar	soğuk	2	gold:1	
+karpuz	yaz	2	gold:1	
+karınca	yuva	2	gold:1	
+kavun	yaz	2	gold:1	
+kazak	yün	2	gold:1	
+kedi	fare	2	gold:1	
+kedi	köpek	2	gold:1	
+kedi	pati	2	gold:1	
+kedi	süt	2	gold:1	
+kek	pasta	2	gold:1	
+kelebek	bahçe	2		
+kelebek	tırtıl	2	gold:1	
+kelebek	çiçek	2	gold:1	
+kitap	kütüphane	2	gold:1	
+kitap	yazar	2	gold:1	
+kola	gazoz	2		
+kolye	boyun	2	gold:1	
+korsan	kılıç	2		
+kovboy	at	2		
+koyun	yün	2	gold:1	
+kuaför	makas	2	gold:1	
+kurbağa	gölet	2	gold:1	
+kurt	ulumak	2		
+kuş	ağaç	2		
+kuş	kafes	2		
+kuş	ötmek	2		
+köpek	av	2		
+köpek	bekçi	2	gold:1	
+küpe	kulak	2	gold:1	
+kılıç	savaş	2		
+kış	mevsim	2	gold:1	
+kış	soğuk	2	gold:1	
+limon	limonata	2	gold:1	
+limon	çay	2		
+lokanta	menü	2		
+mahkeme	dava	2	gold:1	
+makarna	spagetti	2	gold:1	
+makine	fabrika	2	gold:1	
+makyaj	ayna	2	gold:1	
+mantar	orman	2		
+market	kasa	2		
+market	sepet	2		
+masa	tabak	2		
+masa	yemek	2	gold:1	
+maymun	ağaç	2	gold:1	
+maymun	orman	2		
+maç	stadyum	2		
+mağara	karanlık	2		
+mektup	pul	2	gold:1	
+meyve	meyveli	2		
+mont	kış	2	gold:1	
+motor	hız	2		
+mutfak	tencere	2	gold:1	
+muz	meyve	2		
+müze	tarih	2	gold:1	
+müzik	gitar	2	gold:1	
+müzik	konser	2		
+müzik	piyano	2	gold:1	
+nehir	köprü	2	gold:1	
+oda	kapı	2		
+okul	defter	2	gold:1	
+okul	sınıf	2	gold:1	
+okul	çocuk	2	gold:1	
+orman	hayvan	2	gold:1	
+orman	yaban	2		
+otel	oda	2	gold:1	
+otel	resepsiyon	2		
+otobüs	bilet	2	gold:1	
+otobüs	şoför	2	gold:1	
+oyun	oyuncak	2	gold:1	
+para	market	2		
+parfüm	koku	2	gold:1	
+pasta	tatlı	2	gold:1	
+patlıcan	yemek	2		
+pencere	ev	2		
+penguen	buz	2	gold:1	
+peynir	kahvaltı	2		
+peynir	kaşar	2	gold:1	
+pilav	tavuk	2	gold:1	
+piyano	konser	2		
+pizza	peynir	2	gold:1	
+plaj	güneş	2	gold:1	
+plaj	tatil	2		
+plaj	şemsiye	2	gold:1	
+portakal	vitamin	2		
+postane	pul	2		
+radyo	müzik	2	gold:1	
+resim	ressam	2	gold:1	
+restoran	menü	2		
+restoran	yemek	2	gold:1	
+robot	bilgisayar	2		
+roket	füze	2		
+roket	fırlatmak	2		
+rüzgar	fırtına	2	gold:1	
+saat	akrep	2		
+sahne	oyuncu	2		
+salon	koltuk	2	gold:1	
+sandalye	ev	2		
+sandalye	oturmak	2	gold:1	
+saray	padişah	2		
+sarımsak	koku	2	gold:1	
+sinek	sivrisinek	2		
+sinema	patlamış	2		
+sinema	perde	2		
+sonbahar	mevsim	2	gold:1	
+soğan	ağlamak	2		
+spor	futbol	2		
+spor	salon	2	gold:1	
+su	musluk	2		
+süt	bardak	2	gold:1	
+süt	içmek	2		
+süt	çocuk	2		
+sınav	not	2	gold:1	
+tabanca	polis	2		
+tarak	ayna	2		
+tatil	otel	2	gold:1	
+tatil	yaz	2	gold:1	
+tavuk	horoz	2	gold:1	
+tavuk	çiftlik	2		
+tavşan	kulak	2	gold:1	
+tekne	yelken	2		
+telefon	şarj	2	gold:1	
+televizyon	dizi	2	gold:1	
+tencere	yemek	2	gold:1	
+tiyatro	oyuncu	2	gold:1	
+tren	bilet	2		
+tren	vagon	2		
+tren	yolcu	2		
+tuvalet	kağıt	2		
+tuz	deniz	2	gold:1	
+tuz	mutfak	2		
+tuz	yemek	2	gold:1	
+uyku	rüya	2	gold:1	
+uçak	bilet	2		
+uçak	gökyüzü	2		
+uçak	yolcu	2		
+yangın	ateş	2	gold:1	
+yangın	duman	2		
+yaz	mevsim	2	gold:1	
+yağ	kızartma	2	gold:1	
+yağmur	ıslak	2	gold:1	
+yemek	lokanta	2	gold:1	
+yüz	göz	2	gold:1	
+yüzme	deniz	2	gold:1	
+yılan	kıvrılmak	2		
+yılan	sürüngen	2	gold:1	
+yıldız	uzay	2		
+zürafa	boyun	2	gold:1	
+çadır	orman	2		
+çamaşır	makine	2	gold:1	
+çanta	taşımak	2		
+çatal	yemek	2		
+çikolata	tatlı	2	gold:1	
+çikolata	şeker	2	gold:1	
+çilek	tatlı	2		
+çizgi	film	2		
+çiçek	bahar	2	gold:1	
+çiçek	bahçe	2	gold:1	
+çiçek	koku	2		
+çiçek	saksı	2		
+çocuk	oyun	2	gold:1	
+çorap	ayak	2	gold:1	
+çorba	sıcak	2	gold:1	
+çöl	kum	2	gold:1	
+örümcek	ağ	2	gold:1	
+öğrenci	ders	2	gold:1	
+öğretmen	ders	2		
+öğretmen	tahta	2	gold:1	
+öğretmen	öğrenci	2	gold:1	
+üniversite	öğrenci	2		
+ütü	elbise	2		
+üzüm	şarap	2	gold:1	
+şapka	güneş	2	gold:1	
+şarap	bardak	2		
+şarkıcı	sahne	2	gold:1	
+şemsiye	çanta	2		
+şemsiye	ıslak	2		
+şövalye	zırh	2		
+ada	tatil	1		
+altın	para	2	gold:1	
+alışveriş	hafta	1		
+alışveriş	hafta sonu	1		
+alışveriş	sonu	1		
+anahtar	cep	2	gold:1	
+anne	ev	1		
+araba	seyahat	1		
+araba	trafik	2	gold:1	
+arı	bahçe	1		
+arı	yaz	1		
+asker	vatan	2		
+aslan	kafes	1		
+aslan	sirk	2		
+at	orman	1		
+at	sabah	1		
+ateş	yaz	1		
+ay	gökyüzü	2	gold:1	
+ay	şiir	1		
+ayakkabı	yürümek	2		
+ayna	ev	1		
+ayna	sabah	1		
+ağaç	bahçe	2	gold:1	
+ağaç	gölge	2		
+baba	iş	1		
+balon	çocuk	1	gold:1	
+balık	akşam	1		
+balık	restoran	1		
+banka	iş	1		
+banyo	sabah	1		
+bardak	mutfak	2		
+basketbol	spor	2		
+bavul	ev	1		
+bayram	aile	1		
+bebek	ev	1		
+bebek	uyku	1		
+bilgisayar	oyun	1	gold:1	
+bilgisayar	ödev	1		
+bisiklet	hafta	1		
+bisiklet	park	1		
+bisiklet	sonu	1		
+bozuk	telefon	1		
+buz	kış	2	gold:1	
+buzdolabı	mutfak	3	gold:1	
+bıçak	yemek	2		
+ceket	kış	1		
+cüzdan	cep	2		
+dağ	doğa	2		
+dağ	manzara	2		
+defter	yazmak	2		
+defter	çanta	1		
+deniz	yaz	1	gold:1	
+ders	ödev	2	gold:1	
+diş	ağız	3	gold:1	
+doktor	beyaz	1		
+doktor	sağlık	2	gold:1	
+domates	bahçe	1		
+domates	yemek	2		
+dondurma	tatlı	2	gold:1	
+düğün	aile	2		
+ekmek	kahvaltı	1		
+elma	kahvaltı	1		
+elma	sağlık	1		
+elmas	hediye	2		
+ev	akşam	1		
+ev	sıcak	1		
+fabrika	şehir	1		
+fil	afrika	2		
+fil	gri	1		
+film	akşam	1		
+fotoğraf	hatıra	2		
+futbol	hafta	1		
+futbol	hafta sonu	1		
+futbol	sonu	1		
+futbol	televizyon	1		
+fırın	mutfak	2		
+garson	akşam	1		
+gazete	sabah	1		
+gelin	aile	2		
+gemi	seyahat	2		
+gemi	tatil	1		
+gezegen	gece	1		
+gitar	konser	2		
+göl	manzara	1		
+gözlük	sokak	1		
+gül	hediye	1		
+gül	sevgi	1		
+güneş	sabah	1		
+güneş	tatil	1		
+halı	salon	2		
+hastane	acil	3		
+hastane	ziyaret	1		
+hava	gün	1		
+hayvan	avlanmak	1		
+hayvan	belgesel	1		
+hazine	altın	3		
+hediye	sevgi	1		
+heykel	park	1		
+horoz	sabah	1	gold:1	
+hırsız	gece	1		
+ilaç	tedavi	3		
+inek	köy	1		
+inek	peynir	2		
+inek	yeşil	1		
+itfaiye	sokak	1		
+işçi	şehir	1		
+kahve	sabah	1		
+kahve	uyanmak	1		
+kalem	okul	1		
+kalem	çanta	1		
+kamp	yaz	1		
+kapı	güvenlik	1		
+kar	tatil	1		
+karakol	sokak	1		
+kart	şans	1		
+kaz	kış	1		
+kedi	bahçe	1		
+kedi	ev	1		
+kedi	gece	1		
+kedi	uyku	1		
+kelebek	bahar	1		
+kelebek	renk	1		
+kilit	güvenlik	2		
+kitap	hafta	1		
+kitap	hediye	1		
+kitap	sonu	1		
+korsan	deniz	2		
+koşu	sabah	1		
+kral	tarih	1		
+kuaför	şehir	1		
+kurt	orman	2	gold:1	
+kuş	bahar	1		
+kuş	gökyüzü	2	gold:1	
+kuş	sabah	1		
+köpek	bahçe	1		
+köpek	ev	1		
+köpek	park	1		
+köpek	yürüyüş	1		
+köy	sakin	1		
+kütüphane	sessiz	1		
+kış	ev	1		
+lamba	gece	1		
+limon	balık	1		
+limon	salata	1		
+makine	iş	1		
+market	akşam	1		
+masa	ev	1		
+masa	ofis	1	gold:1	
+maymun	hayvanat	2		
+maymun	sirk	2		
+mağara	korku	1		
+mektup	kağıt	2		
+meyve	sağlık	1		
+meyve	tatlı	1		
+mutfak	koku	1		
+mutfak	sabah	1		
+muz	kahvaltı	1		
+muz	tropik	1		
+müze	gezi	1		
+oda	gece	1		
+oda	sessiz	1		
+okul	sabah	1		
+orman	doğa	2	gold:1	
+orman	yürüyüş	1		
+otel	şehir	1		
+otobüs	sabah	1		
+otobüs	yolculuk	1		
+para	hayat	1		
+para	iş	1		
+pasta	kutlama	1		
+pencere	hava	1		
+pencere	manzara	1		
+peynir	sandviç	2		
+piyano	ev	1		
+plaj	yaz	1		
+polis	sokak	1		
+portakal	kış	1		
+portakal	sıkmak	2		
+postane	şehir	1		
+radyo	araba	1		
+resim	duvar	1		
+restoran	akşam	1		
+robot	film	1		
+roket	gökyüzü	1		
+rüzgar	sonbahar	1		
+saat	sabah	1		
+sahne	ışık	1		
+sandalye	oda	1		
+saray	tarih	1		
+satranç	zeka	1		
+saç	baş	3	gold:1	
+sincap	ağaç	2		
+sinema	akşam	1		
+sonbahar	yağmur	1		
+spor	sabah	1		
+spor	sağlık	1	gold:1	
+su	hayat	1		
+su	yağmur	3	gold:1	
+süt	kahvaltı	1		
+süt	sabah	1		
+tabak	mutfak	2		
+tavuk	yemek	2		
+telefon	arkadaş	1		
+telefon	cep	3	gold:1	
+televizyon	akşam	1		
+televizyon	salon	2	gold:1	
+tilki	hile	1		
+tiyatro	akşam	1		
+top	çocuk	1		
+tren	yolculuk	2		
+uzay	gece	1		
+uçak	seyahat	2		
+uçak	tatil	1		
+yangın	orman	1		
+yatak	gece	1		
+yatak	sabah	1		
+yağmur	kış	1		
+yağmur	sokak	1		
+yemek	akşam	1	gold:1	
+yumurta	kahvaltı	2	gold:1	
+yüzme	sağlık	1		
+yüzük	hediye	1		
+yılan	korku	1		
+yılan	orman	2		
+yıldız	dilek	2		
+yıldız	film	1		
+zar	şans	2		
+çadır	yağmur	1		
+çanta	sokak	1		
+çatal	mutfak	2		
+çay	akşam	1		
+çay	sohbet	1		
+çikolata	hediye	1		
+çiçek	hediye	1		
+çocuk	park	1		
+çorap	kış	1		
+çorba	kış	1		
+çöl	deve	3	gold:1	
+ördek	gölet	2		
+öğrenci	sınav	2	gold:1	
+öğretmen	sınav	2		
+öğretmen	ödev	2		
+şapka	yaz	1		
+şarkı	radyo	2	gold:1	
+şehir	kalabalık	1		
+şeker	çocuk	1		
+şemsiye	bahar	1		
+şemsiye	sokak	1		
+altın	altı	0		look-alike
+altın	yağmur	0		
+alışveriş	kuş	0		
+anahtar	yıldız	0		
+anne	bulut	0		
+araba	arı	0		look-alike
+araba	ceviz	0		
+araba	yastık	0		
+armut	arma	0		look-alike
+arı	dolap	0		
+arı	tren	0		
+aslan	pay	0		idiom-trap
+aslan	tarak	0		
+aslan	şişe	0		
+at	radyo	0		
+at	tabela	0		
+at	çorba	0		
+ateş	kalem	0		
+ay	kulaklık	0		
+ay	çorba	0		
+ayak	yorgan	0		idiom-trap
+ayakkabı	bulut	0	gold:0	
+ayna	yağmur	0		
+ayran	kabarmak	0		idiom-trap
+ağaç	ekmek	0		
+ağaç	telefon	0	gold:0	
+ağız	bakla	0		idiom-trap
+ağız	bozuk	0		idiom-trap
+bacak	bakım	0		look-alike
+bahçe	bahane	0		look-alike
+bakkal	bakır	0		look-alike
+balon	mektup	0		
+balık	ayakkabı	0		
+balık	balkon	0		look-alike
+balık	hafıza	0		idiom-trap
+balık	klavye	0	gold:0	
+banka	kedi	0		
+banyo	balık	0		
+banyo	gazete	0		
+bardak	yıldız	0		
+basketbol	yumurta	0		
+bavul	portakal	0		
+baş	göz	0		idiom-trap
+bebek	taksi	0		
+bez	beyaz	0		look-alike
+bilgisayar	yumurta	0		
+bilgisayar	çorap	0		
+bisiklet	bisküvi	0		look-alike
+bisiklet	ceket	0		
+bisiklet	tuz	0		
+boya	boy	0		look-alike
+bozuk	yaprak	0		
+bulut	tabak	0	gold:0	
+burun	kıvırmak	0		idiom-trap
+buzdolabı	gökyüzü	0		
+bıçak	bulut	0		
+bıçak	bıyık	0		look-alike
+bıçak	sırt	0		idiom-trap
+ceket	ağaç	0		
+dağ	dağıtım	0		look-alike
+dağ	fare	0		idiom-trap
+dağ	kaşık	0	gold:0	
+dağ	telefon	0		
+defter	balina	0		
+defter	kapı	0		
+deniz	dolap	0		
+deniz	masa	0	gold:0	
+dil	dilek	0		look-alike
+dil	dökmek	0		idiom-trap
+dil	kemik	0		idiom-trap
+dil	uç	0		idiom-trap
+diş	bulut	0		
+doktor	ayakkabı	0		
+doktor	çiçek	0		
+dolap	dolar	0		look-alike
+dolap	çevirmek	0		idiom-trap
+dolu	dolap	0		look-alike
+domates	araba	0		
+domates	domino	0		look-alike
+domates	mektup	0		
+dondurma	mektup	0		
+doğum	demir	0		
+dört	dörtgen	0		look-alike
+dünya	ev	0		idiom-trap
+düğme	düğün	0		look-alike
+düğün	ayakkabı	0		
+ekmek	aslan	0		idiom-trap
+ekmek	ayna	0		
+ekmek	bulut	0		
+ekmek	eksi	0		look-alike
+ekmek	göl	0		idiom-trap
+el	oğul	0		idiom-trap
+el	taş	0		idiom-trap
+elbise	elmas	0		look-alike
+elma	tabela	0		
+elma	tuz	0		
+elmas	kuş	0		
+ev	gezegen	0		
+ev	çekiç	0		
+eşek	eşya	0		look-alike
+fabrika	dondurma	0	gold:0	
+fare	fark	0	gold:0	look-alike
+fil	kitap	0		
+fil	makas	0		
+film	portakal	0		
+fotoğraf	tuz	0		
+futbol	şemsiye	0		
+fırın	ayakkabı	0		
+fırın	fırsat	0		look-alike
+garson	bulut	0		
+gaz	gazete	0		look-alike
+gazete	kum	0		
+gece	gezgin	0		look-alike
+gelin	dolap	0		
+gemi	azı	0		idiom-trap
+gemi	dolap	0		
+gemi	kalem	0		
+gezegen	tabak	0		
+gitar	peynir	0		
+göz	boya	0		idiom-trap
+göz	gözleme	0		look-alike
+göz	hapis	0		idiom-trap
+göz	kara	0		idiom-trap
+göz	yağ	0		idiom-trap
+göz	şemsiye	0		
+gözlük	peynir	0		
+gül	fren	0		
+gül	gülle	0		look-alike
+gül	kapı	0		
+güneş	kalem	0		
+güneş	çaydanlık	0		
+halı	hali	0		look-alike
+hamam	hamak	0		look-alike
+hamur	hamster	0		look-alike
+hasta	bulut	0		
+hastane	elma	0		
+hastane	kalem	0		
+hava	havlu	0		look-alike
+hava	kedi	0		
+hayvan	fatura	0		
+hayvan	matematik	0		
+hazine	ceket	0		
+hediye	çekiç	0		
+hoca	hoş	0		look-alike
+hırsız	bardak	0		
+ilaç	ağaç	0		
+ilaç	ilan	0	gold:0	look-alike
+ilaç	top	0		
+inek	bilgisayar	0		
+inek	kulaklık	0		
+ip	kazık	0		idiom-trap
+itfaiye	top	0		
+iğne	iğrenç	0		look-alike
+işçi	balon	0		
+kafa	kafe	0		look-alike
+kafa	çekmek	0		idiom-trap
+kahve	gezegen	0		
+kahve	mendil	0		
+kale	ayakkabı	0		
+kalem	fil	0		
+kalem	gökyüzü	0		
+kalp	kalıp	0		look-alike
+kalp	taş	0		idiom-trap
+kalın	kalem	0		look-alike
+kamp	kampüs	0		look-alike
+kamp	telefon	0		
+kamyon	kamu	0		look-alike
+kaplan	kaplama	0		look-alike
+kapı	gemi	0		
+kapı	portakal	0		
+kar	cüzdan	0		
+kar	peynir	0		
+kara	gün	0		idiom-trap
+karga	kargo	0		look-alike
+karga	tulumba	0		idiom-trap
+karpuz	karakol	0		look-alike
+kasap	kasa	0		look-alike
+kavun	kavga	0		look-alike
+kayak	kazak	0	gold:0	look-alike
+kaz	kafa	0		idiom-trap
+kazan	kazak	0		look-alike
+kağıt	kağnı	0		look-alike
+kedi	cetvel	0		
+kedi	kenar	0		look-alike
+kedi	yayınevi	0	gold:0	
+kedi	şemsiye	0		
+kelebek	kalem	0		
+kelebek	masa	0		
+kemik	kemer	0		look-alike
+kese	kes	0		look-alike
+kilit	kilim	0		look-alike
+kilit	yağmur	0		
+kirpi	kirpik	0		look-alike
+kitap	fırın	0		
+kitap	kaplan	0		
+kitap	kıtlık	0		look-alike
+koku	kokteyl	0		look-alike
+kol	kanat	0		idiom-trap
+kol	yen	0		idiom-trap
+korku	korkuluk	0		look-alike
+korsan	kalem	0		
+koyun	koyu	0		look-alike
+kral	bardak	0		
+kuaför	bulut	0		
+kulak	ardı	0		idiom-trap
+kulak	misafir	0		idiom-trap
+kum	kuma	0		look-alike
+kural	kurak	0		look-alike
+kurt	kurtarmak	0		look-alike
+kutu	kutup	0		look-alike
+kuzu	kuzey	0		look-alike
+kuş	bardak	0		
+kuş	kuşak	0		look-alike
+kuş	süt	0		idiom-trap
+kuş	çekmece	0		
+kömür	kümes	0		look-alike
+köpek	kalem	0		
+köpek	köprü	0	gold:0	look-alike
+köpek	pantolon	0		
+köpek	takvim	0	gold:0	
+köy	köşe	0		look-alike
+kıl	pay	0		idiom-trap
+kıvırcık	kıvrım	0		look-alike
+kızak	kızarmak	0		look-alike
+kış	dondurma	0		
+lamba	lale	0		look-alike
+liman	lira	0		look-alike
+limon	liman	0	gold:0	look-alike
+limon	tahta	0		
+limon	çatı	0		
+makas	makarna	0		look-alike
+makine	bulut	0		
+mantar	mantık	0		look-alike
+market	bulut	0		
+masa	bulut	0		
+masa	kedi	0		
+masa	masum	0		look-alike
+masa	maya	0		look-alike
+masal	masa	0		look-alike
+mavi	mağara	0		look-alike
+maymun	kapı	0		
+maymun	oda	0		
+mektup	kuş	0		
+menü	menteşe	0		look-alike
+meyve	demir	0		
+meyve	meydan	0		look-alike
+meyve	televizyon	0		
+mum	dip	0		idiom-trap
+mum	musluk	0		look-alike
+mutfak	bisiklet	0		
+mutfak	mutlu	0		look-alike
+muz	duvar	0		
+muz	kalem	0		
+müzik	çorap	0		
+mısır	mızrak	0		look-alike
+nehir	nem	0		look-alike
+nokta	nöbet	0		look-alike
+ocak	oğlak	0		look-alike
+oda	fil	0		
+oda	sandviç	0		
+okul	denizci	0		
+okul	yıldız	0		
+orman	bilgisayar	0		
+orman	kalem	0		
+orman	orkestra	0		look-alike
+otel	kedi	0		
+otobüs	elma	0		
+otobüs	yağmur	0		
+pabuç	dam	0		idiom-trap
+palto	palyaço	0		look-alike
+para	ağaç	0		
+para	balon	0		
+para	beş	0		idiom-trap
+para	parmak	0		look-alike
+pasta	telefon	0		
+pencere	bisiklet	0		
+pencere	pense	0		look-alike
+pencere	tabak	0		
+perde	pergel	0		look-alike
+petrol	petek	0		look-alike
+peynir	pencere	0		
+peynir	sandalye	0		
+pilot	pilav	0		look-alike
+pire	deve	0		idiom-trap
+pirinç	pirzola	0		look-alike
+piyano	kirpi	0		
+plaj	ofis	0		
+plaj	çekiç	0		
+plak	plan	0		look-alike
+polis	çiçek	0		
+portakal	bisiklet	0		
+portakal	radyo	0		
+postane	kedi	0		
+poşet	pozisyon	0		look-alike
+radyo	radar	0		look-alike
+rakı	raket	0		look-alike
+renk	reşit	0		look-alike
+resim	balık	0		
+resim	reçel	0		look-alike
+restoran	kalem	0		
+robot	çiçek	0		
+roket	yorgan	0		
+roman	roket	0		look-alike
+rüzgar	bardak	0		
+rüzgar	rüya	0		look-alike
+saat	kedi	0		
+sabun	sabır	0		look-alike
+sahne	ceviz	0		
+sakız	sakin	0	gold:0	look-alike
+saman	su	0		idiom-trap
+sandalye	kalem	0		
+sandalye	yağmur	0		
+sandık	sandviç	0		look-alike
+saray	mutfak	0		
+saray	sarı	0		look-alike
+sayfa	saygı	0	gold:0	look-alike
+saç	saf	0		look-alike
+saç	tencere	0		
+sebze	seyahat	0		look-alike
+sinema	bulut	0		
+sirke	sirk	0		look-alike
+siyah	siyasi	0		look-alike
+soba	sobe	0		look-alike
+sofra	sonbahar	0		look-alike
+sonbahar	ayakkabı	0		
+spor	cüzdan	0		
+su	götürmez	0		idiom-trap
+su	kitaplık	0		
+su	tablo	0		
+sürü	sürücü	0		look-alike
+süt	kablo	0		
+süt	kamyon	0		
+sınıf	sınır	0		look-alike
+tabut	tabure	0		look-alike
+tahta	tahıl	0		look-alike
+tane	tank	0		look-alike
+tarak	tarla	0		look-alike
+tarih	tarif	0		look-alike
+tas	tarak	0		idiom-trap
+tatil	çekiç	0		
+tavan	tavla	0		look-alike
+tavuk	telefon	0		
+tavuk	uçak	0		
+taş	çatlasa	0		idiom-trap
+tel	telgraf	0		look-alike
+telefon	ceviz	0		
+telefon	peynir	0		
+televizyon	kaşık	0		
+televizyon	kuş	0		
+televizyon	tuz	0		
+tencere	şapka	0		
+tepe	tepsi	0		look-alike
+terzi	terör	0		look-alike
+tiyatro	şemsiye	0		
+tohum	tokat	0		look-alike
+top	toprak	0		look-alike
+top	yorgan	0		
+tren	bardak	0		
+tren	peynir	0		
+tuz	bilet	0		
+tuz	buz	0		idiom-trap
+tuz	tuzak	0		look-alike
+tırnak	tırmanış	0		look-alike
+uzak	uzay	0		look-alike
+uzay	peynir	0		
+uçak	sabun	0		
+uçak	tabak	0		
+uçak	uçurum	0		look-alike
+vapur	vazo	0		look-alike
+vergi	verim	0		look-alike
+vitrin	vites	0		look-alike
+yaka	yakıt	0		look-alike
+yalan	yaban	0		look-alike
+yangın	şemsiye	0		
+yastık	yaprak	0		look-alike
+yatak	fırın	0		
+yatak	top	0		
+yatak	yatırım	0		look-alike
+yaz	kitap	0		
+yağ	çekmek	0		idiom-trap
+yağmur	bardak	0		
+yağmur	yüzük	0		
+yelek	yeşil	0		look-alike
+yelken	yeğen	0		look-alike
+yemek	bulut	0		
+yemek	yemin	0		look-alike
+yol	yoğurt	0		look-alike
+yoğurt	yoğun	0		look-alike
+yumurta	kapı	0		idiom-trap
+yumurta	yumuşak	0		look-alike
+yüzük	çorba	0		
+yıl	yıldız	0		look-alike
+yılan	ekmek	0		
+yılan	hikaye	0		idiom-trap
+yılan	sandalye	0		
+yıldız	jilet	0		
+yıldız	mutfak	0		
+zaman	zambak	0		look-alike
+zarf	zar	0		look-alike
+zeytin	zeka	0		look-alike
+zil	zihin	0		look-alike
+çadır	masa	0		
+çam	devirmek	0		idiom-trap
+çanta	bulut	0		
+çanta	çanak	0		look-alike
+çatal	yağmur	0		
+çatı	çatal	0		look-alike
+çay	bilet	0		
+çay	halı	0		
+çay	çaylak	0		look-alike
+çeki	çekiç	0		look-alike
+çekirdek	çekirge	0		look-alike
+çikolata	masa	0		
+çilek	çilingir	0		look-alike
+çivi	ceviz	0	gold:0	look-alike
+çiçek	burun	0		idiom-trap
+çiçek	kamyon	0		
+çiçek	çekiç	0		
+çocuk	sabun	0		
+çocuk	çorak	0		look-alike
+çorap	bardak	0		
+çorap	çorba	0		look-alike
+çorba	top	0		
+ördek	örgü	0		look-alike
+öğrenci	balık	0		
+öğretmen	bardak	0		
+öğretmen	köprü	0		
+üzüm	üzgün	0		look-alike
+şal	şalter	0		look-alike
+şapka	çatal	0		
+şarap	şarj	0		look-alike
+şarkı	çatal	0		
+şehir	şeker	0	gold:0	look-alike
+şeker	duvar	0		
+şemsiye	tabak	0		
+şemsiye	yumurta	0		
+şemsiye	şeker	0		look-alike
+şeytan	tüy	0		idiom-trap
+şiir	şişe	0		look-alike
+şirket	şikayet	0		look-alike

@@ -1,0 +1,38 @@
+# Pipeline configuration. All relative paths are relative to the repository root.
+# Every value can be overridden with an environment variable (TRREL_<SECTION>_<KEY>, e.g. TRREL_PATHS_DATA=/mnt/big/data).
+
+[paths]
+# Everything downloaded or produced by the pipeline lives here (git-ignored).
+data = "data"
+# Hand-made gold sets used for evaluation and calibration (committed).
+gold = "eval/gold"
+
+[sources]
+# 00_download_sources.sh fills data/raw/ with these.
+wikipedia_dump = "https://dumps.wikimedia.org/trwiki/latest/trwiki-latest-pages-articles.xml.bz2"
+wiktionary_dump = "https://dumps.wikimedia.org/trwiktionary/latest/trwiktionary-latest-pages-articles.xml.bz2"
+kenet = "https://raw.githubusercontent.com/StarlangSoftware/TurkishWordNet/master/kenet.xml"
+word_list = "https://raw.githubusercontent.com/mertemin/turkish-word-list/master/words.txt"
+subtitle_freq = "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/tr/tr_full.txt"
+fasttext_vectors = "https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.tr.300.vec.gz"
+# TDK Güncel Türkçe Sözlük has no open licence: it is never downloaded by this repo.
+# If you have obtained gts.json yourself, put it at data/raw/gts.json; otherwise run 05 with --no-tdk.
+tdk_gts = "data/raw/gts.json"
+
+[models]
+embed_qw8 = "Qwen/Qwen3-Embedding-8B"
+embed_qw8_template = "Instruct: Verilen Türkçe kelimeyle anlamca en yakın kelimeleri bul\nQuery: {w}"
+embed_trbert = "emrecan/bert-base-turkish-cased-mean-nli-stsb-tr"
+# LLM used both for the association lists (04) and as the teacher (08, 11).
+llm = "cyankiwi/Qwen3.5-9B-AWQ-4bit"
+
+[vocab]
+min_len = 2
+max_len = 16
+fasttext_max_rank = 250000
+fasttext_common_rank = 180000
+subtitle_max_rank = 50000
+
+[export]
+# Neighbors kept per word in the exported table.
+top_k = 300

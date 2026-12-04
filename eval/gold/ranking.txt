@@ -1,0 +1,520 @@
+# Sıralama gold seti: "hedef: yakın olması gerekenler | uzak olması gerekenler (look-alike + birlikte geçme gürültüsü)"
+# format: hedef: yakın kelimeler | uzak kelimeler
+aslan: kaplan hayvan kedi yele kral orman vahşi leopar pençe çita savan | kılıç kaya ceket gül alan ıslak kayık avokado
+kaplan: aslan leopar çita çizgili orman vahşi pençe kedi avcı hayvan | kalem klavye bahçe saat alan kalan kaptan kayık
+kedi: köpek tüy yavru fare pati kuyruk evcil miyav aslan kaplan süt mama | borsa şapka mahkeme gömlek kendi kredi yedi resim
+köpek: kedi kemik kuyruk tasma bekçi kurt yavru evcil sadık pati sokak hayvan | ekonomi bulut klavye şemsiye köprü böcek köpük kepek
+at: eşek binici yele nal eyer yarış ahır dörtnala koşmak hayvan jokey çayır | borsa kaşık yıldız fincan alt kat çekiç buz
+eşek: at katır kulak yük inatçı hayvan koyun çiftlik ahır köy inek tarla | gömlek mikrofon bulut uçak emek etek eşik balıkçı
+inek: süt boynuz çiftlik ahır ot buzağı öküz manda hayvan peynir sağmak | kitap telefon halı kravat ipek binek sinek avukat
+koyun: yün sürü keçi mera et hayvan çiftlik inek süt kurt kırk | bilgisayar kupa tablo saat konu oyun boyun ütü
+keçi: koyun oğlak boynuz sakal süt dağ hayvan peynir meme inek çiftlik | ceket kalem uçak takvim patlıcan astronot şehir metro
+tavuk: yumurta horoz civciv kümes pilav tüy hindi çiftlik et kuş | volkan kılıç şapka klavye çabuk tanık havuz hazine
+horoz: tavuk civciv kümes sabah tüy çiftlik kuş hayvan yumurta | araba ekmek dolap harita hormon koro moloz madalya
+ördek: göl su yüzmek gaga kaz kuş yavru tüy gölet tavuk hayvan yumurta | çatal bilgisayar duvar saat erkek görmek örnek motosiklet
+kaz: ördek gaga kuş göl tüy çiftlik yüzmek tavuk hayvan yumurta | tren ayakkabı resim sandalye kez kız kaç saat
+hindi: tavuk kuş tüy çiftlik yılbaşı et kaz hayvan | süpürge nehir defter gömlek kendi şoför çamaşır buz
+tavşan: havuç kulak yavru zıplamak tüy fare sevimli hayvan kuyruk yeşillik | kamyon bardak şemsiye bilet taban tavan kavşak bağlama
+fare: peynir kedi tuzak kuyruk kemirgen küçük tavşan delik bilgisayar klavye tıklamak ekran | uçak bayrak mont fark kare çare bahçe bavul
+kurt: tilki orman sürü koyun vahşi köpek avcı kış dağ hayvan ay | klavye dondurma kalem ayna yurt kuru kart cadı
+tilki: kurt kurnaz orman tavşan kuyruk kürk vahşi hayvan avcı köpek | halı klavye sandalye pasta bilgi milli ilgi duman
+ayı: bal orman kış mağara pençe kutup vahşi hayvan panda uyku | kalem bilet şemsiye saat aynı ayrı sayı arı
+geyik: orman boynuz hayvan av vahşi koşmak dağ | tablet kemer mikrofon kek geri gelir gedik çiftçi
+zürafa: boyun fil hayvanat savan uzun yaprak leke hayvan safari | klavye okul tencere bardak manav kafe tava omlet
+fil: hortum zürafa hayvanat fildişi büyük kulak savan ağır gergedan hayvan safari | kalem sandalye bardak makas dil pil ayran tiyatro
+gergedan: boynuz fil savan hayvan büyük vahşi zırh zürafa safari | bardak makas halı kitap öğretmen patates gemi uyku
+maymun: muz goril ağaç kuyruk hayvanat orman zıplamak şempanze tırmanmak hayvan | kitap şemsiye oyuncak kapı mayın mamul macun kravat
+goril: maymun orman muz kuvvetli büyük vahşi hayvan şempanze güçlü | klavye kalem şemsiye ayna geri giriş mobil sandalye
+kanguru: yavru kese zıplamak koala hayvan | ceket sandalye bardak takvim şarkıcı gitar silgi kalkan
+koala: ağaç kanguru yaprak uyku hayvan sevimli | kalem klavye ayna kapı kalan kola yüzme avokado
+panda: bambu ayı siyah beyaz hayvan sevimli | şemsiye lamba bardak kalem bana para küpe gitar
+penguen: buz kutup kuş soğuk balık beyaz siyah yüzmek hayvan | güneş kum çöl ateş voleybol pide dizi burun
+kartal: kuş dağ av pençe şahin yırtıcı gaga hayvan | klavye havlu takvim klavye karar kara kanal şort
+şahin: kartal kuş av pençe yırtıcı avcı hayvan | bardak takvim klavye kalem sahip dahil tahin şort
+baykuş: gece kuş ağaç göz akıllı orman hayvan | şemsiye bisiklet bardak ayna bakış sarma çivi kravat
+papağan: kuş konuşmak renkli tüy kafes gaga tropik hayvan | halı şemsiye kalem ayna mercan basketbol lahmacun bulut
+serçe: kuş küçük ağaç tüy çatı hayvan | tencere kalem gömlek bardak süre gerçek sene klavye
+güvercin: kuş barış gaga tüy şehir meydan hayvan | klavye kalem takvim halı kış pilot pasta ambulans
+karga: kuş siyah ağaç gaga tüy kara hayvan | klavye takvim kalem bardak kavga karma lokum itfaiyeci
+leylek: kuş uzun bacak yuva bebek göç gaga hayvan | şemsiye kalem halı çanta meslek eylem çeyrek gözleme
+flamingo: kuş pembe uzun bacak göl tüy bacaklı hayvan | kalem klavye takvim kapı futbolcu zeytin baş mısır
+kaplumbağa: kabuk yavaş yeşil deniz sürüngen yumurta hayvan | klavye halı kitap kalem okul kağıt kasap testere
+timsah: nehir sürüngen diş kuyruk bataklık yırtıcı kertenkele çene yılan hayvan | halı kalem klavye şemsiye imsak şeker ip patlıcan
+yılan: zehir sürüngen kertenkele pul sokmak orman diş timsah hayvan | klavye kitap kalem halı alan çıkan yalan bahçıvan
+kertenkele: sürüngen yılan kuyruk duvar timsah hayvan | halı kalem klavye şemsiye taş kahvaltı kızartma ocak
+kurbağa: gölet zıplamak sulak su yeşil kara sürüngen kuyruk hayvan göl | halı kalem klavye şemsiye deprem cetvel oyuncak meydan
+balık: deniz olta balıkçı akvaryum pul yüzgeç su yüzmek göl ağ ızgara | halı kalem şapka bardak bağlı aralık batık perde
+yunus: deniz akıllı balina yüzmek okyanus gösteri sevimli hayvan balık | halı kalem klavye şemsiye sunum kavun sonbahar harita
+balina: okyanus yunus dev deniz büyük yüzmek balık memeli hayvan | halı kalem klavye şemsiye bana galiba bilinç film
+ahtapot: deniz kol dev kalamar akıllı yengeç mürekkep hayvan ıstakoz | halı kalem klavye şemsiye deprem saz kahve buzdolabı
+denizanası: deniz yakmak şeffaf okyanus plaj ahtapot hayvan yengeç | halı kalem şemsiye kitap kasaba koltuk kral battaniye
+yengeç: deniz kıskaç kabuk plaj ıstakoz karides kum hayvan | halı kalem şemsiye kitap engel denge ütü şövalye
+karides: deniz yengeç ıstakoz kabuk yemek hayvan | halı kalem şemsiye kitap kardeş demirci battaniye terzi
+ıstakoz: deniz yengeç karides kıskaç kabuk hayvan | halı kalem şemsiye kitap kol astronot atkı biber
+arı: bal kovan iğne çiçek sokmak böcek kelebek hayvan | halı klavye kitap şemsiye ayrı ara ayı yüzme
+kelebek: çiçek tırtıl renkli böcek koza bahar arı hayvan | klavye şemsiye kitap halı gelecek gelenek kova baklava
+karınca: böcek yuva koloni küçük yürümek şeker arı örümcek hayvan | klavye şemsiye kitap halı uyarınca sakınca kalınca şarap
+örümcek: ağ böcek örmek bacak küçük zehir yaratık karınca hayvan | klavye şemsiye kitap halı gökkuşağı telefon yosun defter
+sinek: böcek sivrisinek pis ısırmak küçük arı hayvan | klavye şemsiye kitap halı yine inek binek televizyon
+sivrisinek: böcek sinek ısırmak kan yaz kaşıntı arı hayvan | klavye şemsiye kitap halı poğaça kola kol ayva
+böcek: karınca sinek örümcek kelebek küçük sivrisinek bacak yaratık arı hayvan | klavye şemsiye kitap halı bebek köpek börek gitar
+salyangoz: kabuk yavaş sümük bahçe böcek solucan hayvan | klavye şemsiye kitap halı havlu uçak cami sandviç
+solucan: toprak yağmur kurt olta yem bahçe salyangoz böcek hayvan | klavye şemsiye kitap halı bağlama kule basketbol şair
+akrep: zehir çöl iğne böcek kuyruk örümcek burç hayvan | klavye şemsiye kitap halı adres dondurma sarma şeftali
+deve: çöl kervan kum hayvan yük susuz at eşek | klavye şemsiye kitap halı devre dede dere ressam
+katır: eşek at yük hayvan inatçı çiftlik | klavye şemsiye kitap halı kadar katar satır balon
+domuz: çiftlik çamur hayvan et pembe yavru inek koyun | klavye şemsiye kitap halı doğu dokuz omuz tatlı
+yarasa: mağara gece karanlık memeli hayvan kuş | klavye şemsiye kitap halı arama araba yaşama makas
+sincap: ağaç fındık kuyruk orman tırmanmak ceviz küçük hayvan fare | klavye şemsiye kitap halı sinyal fincan sancak şapka
+kirpi: diken küçük hayvan bahçe gece fare | klavye şemsiye kitap halı kişi biri kirli mango
+sürüngen: yılan timsah kertenkele kaplumbağa pul soğukkanlı hayvan | klavye şemsiye kitap halı sürücü dağ mont düğün
+leopar: kaplan aslan çita leke kedi vahşi orman avcı hayvan | klavye şemsiye kitap halı şehir öğretmen bayrak yüzme
+çita: hızlı leopar aslan kaplan leke savan koşmak hayvan | klavye şemsiye kitap halı ay oyuncu melek dizi
+zebra: çizgi siyah beyaz at savan hayvan eşek | klavye şemsiye kitap halı zira sera ayna su
+bizon: boynuz inek vahşi büyük hayvan manda | klavye şemsiye kitap halı bize izin sezon marangoz
+manda: inek boynuz süt çamur hayvan çiftlik bizon | klavye şemsiye kitap halı kumanda mana manga bezelye
+lama: dağ yün hayvan deve tüy | klavye şemsiye kitap halı ama mama yama makarna
+ekmek: fırın un somun simit peynir yemek pide börek kahvaltı dilim fırıncı | uçak mahkeme klavye gömlek etmek çekmek emek ekran
+peynir: süt kaşar beyaz kahvaltı zeytin ekmek yoğurt inek tereyağı lor sütlü | kalem bulut ceket telefon seyir beygir cüce sokak
+yumurta: tavuk omlet kahvaltı sarı beyaz kırmak haşlama kabuk civciv menemen | kalem tren çorap ayna piyano güreş trompet korsan
+süt: inek yoğurt peynir bardak kahvaltı ayran tereyağı beyaz içecek sağmak mama | halı ceket telefon uçak set süs elbise mont
+yoğurt: süt ayran peynir beyaz kahvaltı tereyağı cacık mantı | halı ceket telefon uçak yurt ayak tohum garson
+tereyağı: süt yağ ekmek kahvaltı peynir sürmek yoğurt kaymak | halı telefon uçak kalem demirci itfaiyeci şarkı kavanoz
+bal: arı kahvaltı reçel tatlı kovan sarı şeker kaymak çiçek ayı | baş bol mal çam kayak el bebek traktör
+reçel: kahvaltı çilek bal marmelat tatlı kavanoz ekmek vişne meyve şeker | genel geçen reel karınca çorap tohum kum gergedan
+zeytin: yağ kahvaltı siyah yeşil ağaç peynir ezme turşu zeytinyağı | beyin zemin şeytan aşçı kova hayalet gökkuşağı papatya
+pilav: pirinç tavuk nohut yemek bulgur makarna tabak garnitür kuru | ilan silah ilave park maymun makas sandalye domuz
+makarna: spagetti salça peynir yemek erişte pilav sos hamur tabak | mağara şarkı güreş resim astronot yengeç panda müzisyen
+çorba: mercimek kaşık sıcak yemek tarhana ekmek tabak kış domates | orta forma torba cetvel koltuk kirpi market köprü
+salata: marul domates salatalık yeşil sebze zeytinyağı limon sağlıklı yemek soğan | saat sanat dansçı hindi kova sokak süpürge at
+kebap: et şiş köfte ızgara lahmacun döner kömür ayran yemek | cevap kitap sebep ayna demirci denizanası penguen garson
+köfte: kıyma et ızgara kebap yemek ekmek ayran patates | kötü çifte köşe deve gömlek battaniye tatil bebek
+pizza: peynir hamur dilim fırın salam mantar yemek sosis hamburger | imza plaza perde bayrak tatil kar marangoz çekiç
+hamburger: köfte ekmek patates kola ketçap peynir sandviç yemek pizza | resim burun çiftçi madalya şarkı futbolcu cami kar
+sosis: et salam sucuk sandviç yemek hamburger ketçap kahvaltı | polis ofis tesis papatya dirsek topuk deniz eldiven
+salam: sosis sucuk et sandviç tost kahvaltı dilim jambon | alan saat selam ayak sandalet uçak göğüs bilgisayar
+sucuk: et yumurta pastırma salam baharat kahvaltı tost sosis | çocuk sıcak hukuk fırıncı yazar cami kemer ceket
+pastırma: et sucuk baharat yumurta salam kahvaltı | artırma yatırma kravat gitar papatya çita terlik deri
+lahmacun: pide kıyma ayran kebap hamur fırın yemek ince | göz omuz istasyon dal kurt kupa harita davul
+pide: lahmacun fırın hamur kıyma peynir yemek kebap ekmek kıymalı | bide pire kova kalp hemşire top sokak gömlek
+börek: peynir yufka fırın hamur poğaça su kıymalı patates pide yemek çay | böbrek böcek dansçı balina halat parmak prens köy
+simit: susam fırın ekmek çay kahvaltı poğaça hamur halka börek | sivil sabit limit at kravat kulak halı hırka
+poğaça: börek hamur fırın peynir kahvaltı simit çay | çiçek gemi keman makas yarasa kol nehir yağmur
+baklava: tatlı şerbet fıstık yufka fırın tepsi ceviz lokum pasta | başlama bağlama saklama saray süpürge güneş yüz helikopter
+lokum: tatlı şeker şekerleme fıstık gül çay baklava | yorum okul forum şimşek halat koala manda şövalye
+dondurma: yaz külah soğuk tatlı vanilya çikolata süt pasta | durdurma doldurmak doldurma yelkenli restoran yazar testere şapka
+pasta: günü kek krema tatlı mum fırın çikolata dilim kurabiye | parti hasta posta asker hırka fincan futbol elbise
+kurabiye: bisküvi fırın tatlı çay un şeker kek çikolata pasta | kural kuralı fare dil kar otel tavşan kavanoz
+çikolata: tatlı kakao şeker bar süt bisküvi fındık kek pasta | silgi hakim tırnak kilise gitar fırtına ocak kum
+bisküvi: kurabiye çay süt tatlı şeker çikolata gofret kek | güneş havaalanı koltuk taksi otobüs astronot hapishane yaz
+cips: patates çerez tuz yağ atıştırmalık paket kızartma | cins şimşek keman köprü sel çorap gökkuşağı orman
+şeker: tatlı çay toz şekerleme bal lokum çikolata kek | şehir asker çeker ceket terzi deri çamaşır vadi
+mercimek: çorba kırmızı bakliyat nohut fasulye yemek pilav | mercek vida şair tramvay yelkenli zarf kavanoz eşek
+nohut: pilav bakliyat mercimek fasulye yemek leblebi kuru | konut somut yahut metro yaz yüzme çiçek yarasa
+fasulye: pilav bakliyat nohut mercimek kuru yemek taze sebze | piyano kalem kol prenses kravat kılıç kazak silgi
+mantı: yoğurt hamur kıyma sarımsak yemek tabak | mart canlı martı akrep mercan şehir pul kayık
+dolma: yaprak biber sarma pilav zeytinyağı yemek patlıcan | olmak olma donma deve postane futbolcu tilki konser
+sarma: yaprak dolma pilav zeytinyağı lahana yemek | saçma karma sorma astronot madalya gökyüzü bulut yüzük
+gözleme: hamur yufka peynir ıspanak patates ekmek kahvaltı börek yemek | sözleşme izleme gizleme lama halı kova hakim gazeteci
+omlet: yumurta kahvaltı peynir tava mantar yemek | bilet alet ümmet yengeç dansçı kurbağa kemer ceket
+tost: ekmek kaşar sucuk sandviç kahvaltı ayran peynir | test post dost sokak kurt kasaba taş vida
+sandviç: ekmek tost peynir salam marul domates hamburger yemek jambon | sandalye banka şort boks dizi burun prens şarj
+patates: kızartma soğan pürüz haşlama cips sebze yemek toprak yağ havuç | ambulans park solucan çekiç şimşek bulut çekiç fotoğraf
+kızartma: yağ patates tava tavuk balık kızgın yemek | kabartma çıkartma kısaltma diş basketbol şarkı arı manav
+helva: tatlı şeker tahin irmik un lokum pasta | hava hala halka bacak yazar koşu tatil dudak
+tatlı: şeker baklava pasta dondurma şerbet lokum kek çikolata bal kurabiye | tablo katlı taşlı takvim kayak oyuncak gazeteci resim
+kek: pasta fırın un şeker yumurta tatlı dilim kurabiye bisküvi çikolata | tek kez pek kök çekiç valiz bahçıvan gergedan
+elma: armut meyve muz portakal kiraz şeftali ağaç kırmızı üzüm kayısı yeşil | olma voleybol sivrisinek melek uçak sinek mimar nehir
+armut: elma meyve ağaç muz şeftali kiraz üzüm tatlı portakal | umut somut komut kazak fotoğraf tabak istasyon kaplumbağa
+muz: meyve maymun sarı tropik kabuk elma portakal armut kivi ananas | buz omuz kayak taş sporcu geyik top macun
+portakal: meyve limon mandalina turuncu vitamin elma muz | portföy flamingo ocak film futbolcu metro ressam hapishane
+mandalina: portakal meyve limon turuncu kış kabuk elma | davul oyun raket kravat gül ceket sincap kova
+limon: sarı limonata portakal meyve vitamin çay mandalina | iman liman çimen parmak ayakkabı kas ağız öğretmen
+üzüm: bağ şarap salkım meyve kuru pekmez elma armut kiraz çilek | tilki ayna panda kravat boks bere sırt taç
+çilek: kırmızı reçel meyve ahududu bahar tatlı kiraz vişne elma | bile çiçek bilek fare fabrika keman yengeç boyun
+kiraz: vişne meyve kırmızı ağaç çilek saplı yaz erik şeftali elma | karar biraz kitap kiralık kilit kaplumbağa roket tenis
+vişne: kiraz meyve kırmızı reçel şerbet çilek erik | yine işte vize kale deri saat şemsiye futbolcu
+şeftali: meyve kayısı armut yaz tüylü elma erik | kilit mercan yüz keman bebek sincap hakim kayık
+kayısı: meyve şeftali kuru turuncu yaz erik elma | mayıs sayılı kalıcı çiçek kütüphane taş oyun kaya
+erik: meyve kayısı şeftali kiraz ağaç | etik eğik eşik kertenkele televizyon tişört konser film
+incir: meyve kuru ağaç hurma tatlı üzüm | ince sinir zincir zebra eşek kilit şimşek fırıncı
+karpuz: yaz kavun dilim kırmızı çekirdek meyve | maruz kartuş trompet bakkal bebek saz dil gökyüzü
+kavun: karpuz yaz meyve tatlı dilim peynir | kabul kadın kanun ayı ay toprak balina koşu
+nar: kırmızı meyve çekirdek tane şerbet elma | var kar bar testere traktör mektup meydan karga
+ananas: tropik meyve sarı mango kivi muz | anayasa ajans anons dağ kupa köpek ayı şarkıcı
+kivi: meyve yeşil tropik muz ananas mango | kişi kimi çivi yatak bayrak asker diz denizaltı
+hurma: meyve tatlı çöl palmiye kuru incir | kurma durma hurda ip halat sandalet okul katır
+ayva: meyve sarı ağaç tatlı armut elma | ayna traktör kalem melek perde diz kas madalya
+dut: meyve ağaç kuru ahududu böğürtlen çilek | duş şut kasaba böcek balık kalem eldiven pilot
+böğürtlen: meyve ahududu dut çilek orman mor | tabak sinek horoz temizlikçi denizaltı motosiklet süpürge el
+ahududu: meyve böğürtlen çilek kırmızı reçel dut | cüzdan tavşan cami top koltuk ayı çivi vida
+mango: meyve tropik ananas sarı kivi muz | hangi kargo tango lale kafe kayak pusula karın
+avokado: meyve yeşil tropik sağlıklı salata mango muz | sırt kum kapı dansçı korsan çanta kamera at
+domates: salata kırmızı sebze salça biber salatalık soğan patlıcan | saz atkı dudak karga denizaltı güreş bant halı
+salatalık: salata yeşil sebze turşu domates cacık biber marul | kalabalık sakatlık alabalık bacak sinek şimşek sabun anahtar
+biber: sebze dolma acı yeşil kırmızı domates patlıcan salatalık tuz | birer fiber biner cadde kedi lamba zebra şair
+patlıcan: sebze mor kızartma dolma biber domates kabak | patlama patlayıcı aşçı fırça şarkıcı mektup ayak köprü
+soğan: sebze gözyaşı yemek sarımsak halka kabuk patates havuç | yoğun doğal sorun akrep vapur araba bisiklet şemsiye
+sarımsak: sebze koku soğan diş yemek baharat biber | tarımsal sarışın şarkıcı peri kılıç bahar çekiç boyun
+havuç: sebze turuncu tavşan salata pancar patates turp | hava hariç avuç kasap kolye merdiven otobüs kanguru
+ıspanak: sebze yeşil yaprak börek salata marul lahana pırasa | metro çiftlik roket uçak gitar tavşan taksi para
+marul: salata yeşil yaprak sebze ıspanak lahana | mart makul mamul eldiven traktör müzik aslan sabun
+lahana: sebze yaprak sarma yeşil karnabahar marul brokoli | şahane bahane lavanta sepet bahçıvan çatal bebek kirpi
+karnabahar: sebze lahana brokoli beyaz yemek yeşil sağlıklı salata | sinek sinema arı kraliçe bahar kirpi dil leylek
+brokoli: sebze yeşil karnabahar sağlıklı lahana | hastane çiçek tohum havaalanı hayalet şişe yatak film
+kabak: sebze yeşil turuncu mücver dolma patlıcan biber | kaçak kayak kazak tabak cadı uyku atkı diş
+mısır: sebze sarı tane koçan bezelye | sınır sıfır timsah çiçek valiz restoran müzik örümcek
+bezelye: sebze yeşil tane bakliyat fasulye mısır | goril at hazine geyik bilet kale bere kral
+pırasa: sebze yeşil zeytinyağlı soğan ıspanak | piyasa parasal bulut fırın müzik silgi kolye boks
+turp: sebze kırmızı kök salata havuç pancar | bilezik etek kale kaplan bere fare hapishane buz
+pancar: sebze kırmızı kök şeker havuç turp | ancak pazar merdiven tavuk köpek ressam ahtapot bavul
+kereviz: sebze kök yaprak zeytinyağlı havuç pırasa | kenevir kas mont oyuncak uçak kalp hemşire gergedan
+maydanoz: yeşil yaprak salata baharat nane sebze | kapı hazine yüz keman yunus ağız mercan asker
+nane: yeşil yaprak baharat çay maydanoz koku | tane name hane defter boks ceket bayrak kulak
+su: içmek şişe bardak deniz yağmur sıvı nehir musluk çay içecek | gözlük toprak makas beyin berber top kelebek fotoğraf
+çay: bardak demlik çaydanlık şeker kahve limon sıcak içmek demli içecek | ay bay çal yay kurt motosiklet domuz büyücü
+kahve: fincan kahvaltı çay kafein sıcak içmek köpük içecek | sahne sahte bahçe restoran omuz saz havlu kütüphane
+ayran: yoğurt süt kebap içecek soğuk tuzlu lahmacun | hayran ayan beyin şapka yatak koltuk gözlük sandalye
+limonata: limon içecek soğuk yaz buz şeker meyve | roket hastane köprü uçak bilgisayar bulut voleybol kalkan
+kola: gazoz içecek soğuk gazlı şişe hamburger | kala koca kova koala sincap tilki burun tatil
+gazoz: kola içecek gazlı soğuk şişe limonata | mazot gaza halı sırt şarkıcı prenses roket kilit
+şarap: üzüm bağ kadeh içki bira kırmızı | karar arap harap bardak koşu salyangoz istasyon halı
+bira: içki köpük şarap kadeh soğuk | biri lira bina havaalanı bacak bağlama madalya kayık
+salep: sıcak içecek kış tarçın süt çay kahve | sahip salı talep sel dudak basketbol tırnak tişört
+şerbet: tatlı içecek şeker baklava meyve limonata | serbest şirket şerit rüzgar bardak bayrak davul astronot
+masa: sandalye sofra yemek ayak çekmece mutfak oturmak ahşap kitap tabak yazı | maça kasa mama süt dağ katır şövalye sokak
+sandalye: masa oturmak koltuk ayak sırt mutfak ahşap tabure mobilya salon ev | sandık sandviç yumurta polis çita ıstakoz köpek avokado
+koltuk: oturmak salon kanepe sandalye televizyon rahat yumuşak mobilya ev | soluk kolluk kollu böcek köprü duman tavuk muz
+yatak: yastık yorgan uyku oda battaniye çarşaf uyumak gece mobilya | yasak pırasa böcek bayrak hakim temizlikçi volkan kütüphane
+yastık: yatak yorgan uyku battaniye kılıf yumuşak baş oda | artık yazık fıstık cips mimar arı kavun şemsiye
+yorgan: yatak yastık battaniye uyku kış sıcak örtü oda | orman oran organ pilav sivrisinek mango flamingo futbolcu
+battaniye: yorgan yatak kış sıcak örtü yün yastık | diz horoz lokum dondurma dut kale konser su
+halı: yer salon oda kilim dokuma yün perde ev | salı hale halk aslan meşe kek avukat pırasa
+perde: pencere oda ev kumaş güneş cam halı salon | elde bende pembe salatalık kelebek tavşan manda cüce
+ayna: yüz banyo cam yansıma saç makyaj bakmak pencere oda tarak | aynı ana ayni ayva doktor karın otel saz
+lamba: ışık ampul elektrik masa gece aydınlatma abajur oda | kaba bomba damga asker karnabahar yağmur el gazeteci
+televizyon: kumanda ekran dizi kanal film haber izlemek salon bilgisayar telefon radyo | çiftlik gol pilav parmak mercan panda pusula kütüphane
+telefon: arama mesaj şarj ekran cep numara konuşmak zil bilgisayar televizyon kulaklık | kış trompet kamyon baykuş sinema saat bezelye pilot
+bilgisayar: klavye ekran fare masaüstü yazılım dizüstü oyun telefon televizyon program | poğaça ananas bilet kaz reçel dansçı meydan yüzme
+klavye: bilgisayar tuş fare yazmak ekran harf | ilave müze tavuk inek zebra elma portakal zürafa
+ekran: bilgisayar telefon televizyon monitör görüntü dokunmatik | tekrar kral evren kar kebap sürüngen roket yağmur
+kulaklık: müzik kulak ses telefon dinlemek kablo şarj | kolaylık uzaklık kuraklık pilot deniz pusula güreş madalya
+şarj: telefon pil kablo priz elektrik kulaklık | şart şark patlıcan kan doktor kemik lale karides
+kamera: fotoğraf video çekmek film görüntü telefon | kara kemer macera demirci kum sandviç maymun geyik
+saat: kol zaman dakika akrep yelkovan duvar çalar alarm saniye pil | sanat saray salata vaat resim uyku tost futbolcu
+gözlük: göz cam numara okumak güneş çerçeve | günlük özlük sözlük düğün kayısı göğüs kılıç uçak
+çanta: okul omuz cüzdan el taşımak sırt bavul öğrenci | hafta bana hatta sokak harita süt vişne maymun
+cüzdan: para kart çanta cep bozuk kimlik | yüzden kayak sucuk yunus park makarna dil salep
+anahtar: kapı kilit cep ev araba anahtarlık cüzdan | kelebek tarla leylek kirpi saç kek sinek fırıncı
+kilit: anahtar kapı kasa kilitlemek asma şifre | kişi kimlik pilot okul çilek deri kayısı lahmacun
+bardak: su çay cam içmek kırmak sıvı fincan tabak çatal kaşık | parlak bakmak çardak nar vişne baykuş bağlama kış
+tabak: yemek çatal kaşık sofra porselen bardak bıçak fincan garson | sabah kabak tarak lama astronot yumurta lamba deri
+çatal: kaşık bıçak tabak yemek sofra bardak | iptal yasal tatil şimşek gol poğaça şelale kale
+kaşık: çatal bıçak çorba tabak yemek bardak | karşı aşık kazık kayık limonata diz prens sokak
+bıçak: çatal kaşık kesmek mutfak keskin ekmek makas kasap | ırak sıcak uçak davul fabrika solucan kalem güneş
+tencere: ocak yemek tava mutfak pişirmek | pencere testere tezkere çimen sürüngen trompet kan papağan
+tava: yağ ocak yumurta tencere kızartma mutfak | hava dava tavla hemşire okul kayak fasulye taç
+kavanoz: reçel turşu cam mutfak şişe bardak | kirpi nane gökyüzü güvercin at tatil telefon karides
+şişe: su cam içecek bardak kavanoz parfüm | şimşek şike şişme sivrisinek dirsek müzisyen dut şair
+fincan: kahve çay tabak kulp bardak | insan final finans sincap avokado böcek çikolata gökkuşağı
+çaydanlık: çay demlik ocak su fincan bardak | aydınlık hayranlık saydamlık astronot katır dal bayrak harita
+buzdolabı: soğuk mutfak yiyecek buz dondurucu süt ocak fırın | konser avukat basketbol dansçı uçak bakkal kurt baklava
+fırın: ekmek pasta pişirmek mutfak sıcak ocak buzdolabı börek kek kurabiye pide | yarın karın kırım fırtına gül şair karınca şoför
+ocak: fırın mutfak tencere gaz yemek ateş buzdolabı tava çaydanlık | sokak odak saç yağmur şehir kupa papağan kanguru
+çamaşır: makine sabun ütü kirli yıkamak askı temizlik | yaraşır mantar halı solucan okçuluk börek inek nane
+ütü: gömlek çamaşır buhar elektrik elbise pantolon düzgün sıcak | avukat peynir lahana postane bezelye koşu şarkı liman
+süpürge: temizlik toz halı ev elektrik cadı | sömürge gökyüzü yılan bacak sonbahar bağlama yarasa göz
+fırça: boya diş saç temizlik tarak macun ressam | sıra firma parça madalya turp kale bira beyin
+macun: diş fırça nane ağız banyo | kanun mezun maruz maymun dağ kaz kurabiye kivi
+sabun: banyo köpük el temiz kokulu havlu duş çamaşır | kabul satın sorun ayak fırıncı sinek boks avokado
+havlu: banyo su plaj sabun duş | haçlı yavru avlu zeytin pilot vadi şeftali köpek
+şemsiye: yağmur açmak sap ıslak plaj bulut | ahtapot bahar bakkal tohum mimar topuk armut saç
+bavul: valiz seyahat yolculuk tatil çanta | kabul havuz davul şerbet buz kızartma börek inek
+valiz: bavul seyahat tatil yolculuk eşya çanta havaalanı | mali vakit analiz kütüphane kebap çam şair sokak
+defter: kalem okul yazı sayfa ders ödev kitap silgi | destek değer sefer şut şeftali kurabiye gitar berber
+kitap: sayfa kütüphane yazar okumak roman şiir defter kalem okuma okul | hitap gitar kiraz kutup mango duman sincap trompet
+kalem: defter silgi kağıt yazmak okul mürekkep kitap cetvel | kasım hale alem dağ helva ekmek harita köfte
+silgi: kalem defter silmek okul hata cetvel | bilgi milli ilgi limonata ayı yaprak sosis market
+cetvel: kalem çizgi ölçmek okul uzunluk silgi defter | evvel eşek salep sosis muz ananas raket bacak
+makas: kesmek kağıt bıçak saç terzi berber kuaför tırnak | mayıs takas kamyon süt ada saray kalkan voleybol
+bant: yapıştırmak kağıt yapışkan paket makas | bana rant kaplan plaj tatil sinema kahve penguen
+kağıt: kalem defter yazı beyaz mektup yırtmak zarf para | kayıt kanıt kasıt bizon şelale karpuz bezelye raket
+mektup: zarf pul posta yazmak kağıt | mensup şarap domuz timsah buz yoğurt elma deve
+zarf: mektup pul posta kağıt adres yazmak | sarf harf zarif yarasa doktor harita tereyağı restoran
+pul: mektup zarf posta koleksiyon yapıştırmak adres balık | bul pil kul dansçı nane şövalye lahana bal
+para: banka cüzdan bozuk kağıt lira kasa altın alışveriş borç maaş zengin | ara park parmak panda peri berber yılan mango
+balon: doğum günü şişirmek patlamak çocuk top oyuncak | salon balkon baron koala dağ kamyon şeker kabak
+top: futbol oyun yuvarlak şut çocuk basketbol balon oyuncak voleybol | tıp tip ton kanguru pilav karın büyücü şarap
+oyuncak: çocuk oyun bebek top balon | boyunca güreş okçuluk büyücü denizanası bacak el müze
+bebek: anne biberon oyuncak bez beşik emzik ağlamak çocuk doğum küçük | gerek yemek böcek berber muz yumurta makarna güreş
+ip: halat düğüm bağlamak çivi sicim urgan ipek | tip cip kızartma kaplan sonbahar şeker tiyatro yüzme
+halat: ip düğüm gemi bağlamak urgan çekmek kalın | hayat hasat hurma timsah kertenkele mango harita futbol
+çivi: çekiç tahta vida tornavida testere | ceviz çini kivi çöl kirpi yılan ateş bisküvi
+çekiç: çivi tahta vurmak alet tamir tornavida testere vida marangoz | peki şekil çeşit köy peynir sel dil güreş
+testere: tahta kesmek alet ağaç çekiç tornavida vida | tencere tezkere sinema köy kalkan deri yarasa tavuk
+vida: tornavida çivi alet cıvata çekiç | veda nida cüce kamyon harita vadi raket postane
+tornavida: vida alet çekiç tamir çivi | müzisyen kemik yıldız portakal ekmek göl nehir yılan
+merdiven: çıkmak basamak kat bina inmek tırmanmak | eldiven sırt manav dal topuk helva armut makarna
+sepet: meyve alışveriş örgü kova çanta | evet süper senet stadyum orman buz havuç meydan
+kova: su plaj kum temizlik sepet çöp | koca kola koza timsah marul ayna kapı deprem
+elbise: etek gelin kadın moda giymek kumaş gömlek pantolon ceket terzi | lise kayak klavye köprü bira hamburger rüzgar sokak
+pantolon: kemer cep giymek bacak kot gömlek etek ceket | okul ıstakoz salam rüzgar mantar göğüs zindan köy
+gömlek: kravat yaka düğme giymek kol pantolon ceket tişört ütü | görmek gözlem çömlek çikolata şut plaj böğürtlen penguen
+tişört: şort yaz giymek pamuk gömlek pantolon | kelebek sosis şövalye koyun bisküvi gözleme şemsiye sucuk
+ceket: pantolon cep giymek takım gömlek mont kazak | evet şeker ceset tenis fotoğraf şarkıcı tırnak plaj
+mont: kış soğuk kalın giymek ceket kazak atkı | font kont tavşan doktor kılıç postane topuk biber
+kazak: kış yün hırka sıcak mont ceket giymek | kaçak kazanmak kayak kabak film forma hakem volkan
+hırka: kazak kış yün düğme ceket mont giymek | sıra harika marka fırtına büyücü bisküvi peri mağara
+etek: elbise bacak kadın giymek pantolon gömlek | tek etmek eşek karnabahar meydan asker saray hurma
+şort: yaz plaj tişört giymek pantolon | şart müzik şut pancar telefon kemik istasyon göğüs
+çorap: ayak ayakkabı giymek yün terlik bot | oran moral şut tohum arı baklava karın balina
+ayakkabı: ayak çorap bot terlik giymek bağcık sandalet koşu | papatya kış film cadde peri şarap prenses ağız
+bot: ayakkabı kar çamur giymek çorap ayak | boş bol not çita ördek sel karides şeftali
+terlik: ayak ev giymek ayakkabı çorap sandalet | teknik tercih termik oyun kupa şarkıcı saz fırtına
+sandalet: ayak yaz ayakkabı terlik plaj | adalet tiyatro sel buz zürafa kupa penguen papatya
+şapka: kafa güneş giymek bere atkı eldiven | başka marka şaka pizza kök mantı havaalanı domuz
+bere: kafa kış soğuk şapka atkı eldiven | beri kere dere karga tilki uçak gül leopar
+atkı: boyun kış soğuk bere eldiven şapka | askı ayna süt reçel nar kurabiye hamburger keman
+eldiven: el kış soğuk parmak bere atkı boks | elden merdiven kiraz bağlama göğüs salata limon kurabiye
+kemer: pantolon bel gömlek kayış giyim | kamera kümes dizi marangoz kupa goril panda voleybol
+kravat: gömlek takım boyun ceket elbise iş giyim | rahat kavak sokak dirsek mercimek bakkal baklava kertenkele
+yüzük: parmak altın evlilik nişan kolye küpe bilezik | büyük yüzde küçük lokum koşu kartal saz omlet
+kolye: boyun altın takı yüzük küpe bilezik | kolay künye koyu eşek yosun kebap ressam bakkal
+küpe: kulak takı altın yüzük kolye bilezik | küme küre takvim kaplumbağa çam çimen hemşire kartal
+bilezik: kol altın takı yüzük kolye küpe | birleşik kale tenis çita madalya katır piyano çekiç
+araba: otomobil tekerlek direksiyon benzin yol şoför motor lastik otobüs kamyon motosiklet taksi | arama acaba kasaba akraba sürüngen penguen soğan şeker
+otobüs: yolcu şoför yol bilet toplu araba kamyon tren metro | çekiç dansçı çarşı hazine manav papatya cüce burun
+tren: istasyon ray vagon yolcu bilet lokomotif otobüs metro tramvay yol | ten fren bağlama cadı mandalina leylek mercan halı
+uçak: havaalanı pilot gökyüzü yolcu helikopter kaptan | uzak uşak ufak bıçak futbolcu beyin tatlı baklava
+gemi: deniz liman kaptan yolcu vapur dalga denizaltı kayık korsan yelken | geri gezi demirci köprü kek yılan garson futbolcu
+vapur: deniz liman iskele yolcu boğaz gemi kayık | rapor hamur sahur diş mandalina sarımsak erik makarna
+bisiklet: pedal tekerlek gidon kask yol motosiklet | çita gökyüzü roket geyik panda avokado salatalık sporcu
+motosiklet: motor tekerlek kask yol hız bisiklet araba | tohum çay elma bel deprem pancar uyku bilet
+kamyon: yük tekerlek şoför yol büyük araba otobüs traktör motor | afyon kanyon kimyon hakem sürüngen ahtapot market kayısı
+traktör: tarla çiftçi tekerlek köy kamyon araba | rektör aktör faktör kurbağa çam pusula salatalık fabrika
+helikopter: pervane havaalanı gökyüzü uçak pilot kurtarma | kaplumbağa tost karınca kurt temizlikçi terzi resim kral
+roket: uzay fırlatmak yakıt gökyüzü uçak | tokat robot poşet hastane kuaför kertenkele kum pusula
+tramvay: ray yolcu şehir tren metro otobüs | cadı bel penguen horoz lokum terzi trompet balık
+metro: tünel istasyon yer altı şehir yolcu tren tramvay otobüs | petrol metal ressam tereyağı kral kalkan kuaför mercan
+taksi: şoför yolcu sarı yol araba otobüs şehir | takip takım aksi şarap cadı dondurma hemşire şeftali
+kayık: deniz göl kürek balıkçı gemi vapur | layık kaşık incir müzisyen bira demirci turp pasta
+yelkenli: deniz rüzgar yelken tekne gemi kayık | penguen gol ağaç vadi bira takvim zebra kayak
+denizaltı: deniz su derin gemi | köy kök elma geyik kalem taç süt hapishane
+ambulans: hastane acil siren hasta araba doktor | böğürtlen maymun su omuz ağaç müze uyku eşek
+ev: oda kapı bahçe çatı mutfak aile salon yuva apartman banyo bina mahalle | patlıcan salam top leopar kitap sepet çekiç çorba
+okul: öğretmen öğrenci ders sınıf tahta ödev sınav zil defter kitap kalem müdür | kul lokum gözleme mercimek omlet salam elma yüzük
+hastane: doktor hemşire hasta ilaç ameliyat ambulans acil tedavi yatak sağlık sedye muayene | kestane pastane postane bıçak horoz şarj otobüs sosis
+market: alışveriş sebze meyve kasa sepet ürün bakkal manav pazar | hareket merkez maket lamba pide gazoz mont sinek
+bakkal: market ekmek alışveriş mahalle sigara manav pazar | başka başkan taç lamba şemsiye inek nohut aslan
+cami: ezan imam minare namaz hoca kilise | cari hami cani kahvaltı roket şeker yengeç kazak
+kilise: çan haç papaz ibadet cami | kimse kişisel kelime kabak pusula karides denizanası kereviz
+köprü: nehir yol araba boğaz geçmek bina | kötü köpek köylü ayran davul mango karides katır
+kale: sur kule savunma tarih taş saray futbol gol kum | hale kalp kafe lale peynir şişe ayva pancar
+saray: kral kraliçe padişah taht tarih kale müze prenses | saat karar sanat katır keman gitar kertenkele gözlük
+müze: tarih sergi sanat tablo saray | füze meze flüt kalem karınca kılıç solucan kolye
+sinema: film bilet salon perde mısır oyuncu tiyatro | sunma sitem kalem silgi çita şarap muz yüzme
+tiyatro: sahne oyuncu perde seyirci oyun sinema | patates bayrak vişne fare sosis bardak tenis şarap
+stadyum: futbol maç taraftar saha tribün | sodyum gitar böcek müzik kamera mango patlıcan şahin
+havaalanı: uçak pilot valiz bilet yolcu pist istasyon liman | reçel omlet mantı kamera zarf peynir kış zindan
+liman: gemi vapur deniz iskele kaptan istasyon | iman limon lisan sivrisinek kemer ocak salam mont
+istasyon: tren ray yolcu bilet peron liman havaalanı | istatistik rotasyon imitasyon karga gitar futbol kavanoz şarj
+park: bahçe ağaç bank çocuk çim | para fark papağan ekran pırasa gömlek hazine konser
+bahçe: çiçek ağaç çim sulamak park ev | sahne kahve sahte çaydanlık ördek tavşan kazak yüzme
+sokak: cadde yol mahalle ev bina şehir | ocak sıcak sokmak ayran bilezik vişne vida şarap
+cadde: sokak yol araba şehir meydan | madde ciddi iade uçak patates konser müzik kule
+meydan: şehir kalabalık heykel sokak cadde park | beyan şeytan mercan salam çivi yunus karnabahar ceket
+çarşı: pazar alışveriş satıcı market esnaf sokak | karşı yarı şarkı konser çivi bavul baklava zürafa
+pazar: manav sebze meyve satıcı alışveriş çarşı market | yazar hazar azar pancar pizza ahtapot gitar sucuk
+otel: oda tatil resepsiyon yatak misafir restoran | tel sivrisinek akrep yumurta traktör bıçak küpe nohut
+restoran: yemek garson masa menü lokanta otel kafe | balon kapı manda yaz zindan akrep bizon ip
+kafe: kahve çay pasta masa restoran | kafa kare kale otobüs sarımsak pırasa büyücü üzüm
+kütüphane: kitap okumak sessiz masa okul müze | yorgan battaniye macun koşu salata küpe yoğurt kayık
+banka: para kredi hesap kasa postane | başka bana kanka şapka defter düğün tornavida tavşan
+postane: mektup pul zarf kargo banka | hastane kestane pastane penguen ütü yorgan sarımsak tişört
+hapishane: suç cezaevi polis hücre mahkeme karakol | pasta şeker televizyon çita hazine harita poğaça mantı
+fabrika: işçi makine üretim baca ürün sanayi | harika süpürge madalya prenses saz valiz muz ayna
+çiftlik: inek koyun tavuk çiftçi tarla ahır köy hayvan domuz | koşu havlu şeftali sabun kurbağa gömlek bezelye sandalye
+tarla: çiftçi traktör toprak çiftlik köy pirinç | fazla takla tavla kızartma masa karnabahar kavun arı
+orman: ağaç hayvan yaprak yeşil çam avcı dağ doğa aslan ayı kaplan kurt | oran organ korsan yorgan dizi bot kayık tabak
+çöl: kum deve sıcak vaha kurak dağ | çöp çal perde bot elbise ayva araba ıstakoz
+dağ: tepe zirve kar kayak orman kaya kartal | sağ yağ dar karides papağan vişne film bahar
+deniz: okyanus dalga plaj göl kum balık gemi mavi tuz kıyı | değil henüz geniz muz bisiklet goril karnabahar yarasa
+göl: su ördek gölet nehir kıyı balık deniz | göz gol gül pancar defter inek melek ocak
+nehir: su köprü akarsu göl dere deniz timsah şelale | şehir zehir bira hazine karga tavuk papağan resim
+şelale: su nehir dağ doğa göl | helal lale koala brokoli kravat domates arı dondurma
+ada: deniz adacık tatil kıyı göl plaj | ama ana ara çanta cüzdan buzdolabı bayrak silgi
+plaj: kum deniz şemsiye güneş şort havlu ada tatil | plan plak nar horoz makas saz bot vida
+mağara: karanlık yarasa dağ taş kaya | manzara macera makarna taç harita kral yemek top
+vadi: dağ dere yeşil nehir orman | vali vade yüzme sandalye muz eldiven şemsiye mandalina
+kasaba: köy şehir mahalle küçük | kaba acaba araba bıçak fırın fil tren kitap
+köy: tarla çiftçi kasaba doğa hayvan mahalle | kök kör yüzük nohut süpürge ocak boks ayakkabı
+şehir: bina trafik kalabalık cadde apartman köy kasaba | şeker zehir nehir poğaça sürüngen havuç maydanoz kartal
+güneş: sıcak yaz ışık gökyüzü ay yıldız gündüz plaj sarı şapka | genel güzel güreş köpek flamingo sucuk sosis davul
+ay: gece yıldız gökyüzü dolunay uzay güneş gün yıl | çay bay yay tavşan dondurma kaplumbağa ördek marul
+yıldız: gece gökyüzü ay uzay güneş | yıllık yalnız cılız çivi keman futbol ip yumurta
+gökyüzü: bulut güneş ay yıldız mavi kuş | ekmek korsan çikolata kamera tenis kereviz sivrisinek yüzük
+bulut: yağmur gökyüzü gri sis kar | bulunmak umut bilet hayalet pusula pantolon bilgisayar tatlı
+yağmur: şemsiye bulut ıslak damla çamur kar fırtına dolu hava su | yağ mağdur hamur bezelye turp kamera hamburger yastık
+kar: kış beyaz soğuk kayak buz yağmur dolu adam bot | var kaç kan kas hakem ayva yılan zeytin
+fırtına: rüzgar yağmur şimşek gök deniz | fırın kelebek lokum çilek nar gözleme defter domates
+rüzgar: fırtına hava yelken serin | pul karides sabun perde papağan madalya nar testere
+şimşek: gök gürültü fırtına yağmur | şişe fişek köfte maymun müzik bayrak çekiç karpuz
+gökkuşağı: renk yağmur güneş gökyüzü yedi | koyun telefon yatak kitap lahana harita mango ıstakoz
+volkan: lav yanardağ patlamak magma deprem dağ | balkan kalkan vokal kavanoz film pasta helva katır
+deprem: sarsıntı yıkım bina enkaz volkan sel yer | devre devren dere ambulans salam kaplumbağa mont kertenkele
+sel: su yağmur nehir baskın | el sen ses sol goril küpe yarasa pantolon
+toprak: tohum bitki tarla çamur kum taş çimen | toplam yaprak bıçak denizaltı kivi katır hindi gazoz
+taş: kaya dağ sert nehir toprak kum | tam baş yaş ahududu balon masa tava hayalet
+kaya: taş dağ sert uçurum toprak | kaza kara kaba konser balon sarımsak kivi baykuş
+kum: plaj çöl deniz tanecik kale toprak taş | kuş kul gömlek gözlük örümcek bavul üzüm zeytin
+çimen: yeşil bahçe park ot çiçek | hemen giren limon yüzme flamingo çamaşır top bayrak
+çiçek: gül lale papatya bahçe bahar koku vazo bitki kelebek | ipek içmek çilek kapı gözlük armut lahana hurma
+gül: çiçek diken kırmızı koku bahçe lale papatya | gün güç gol göl güreş gömlek gömlek tren
+lale: çiçek bahar renkli bahçe gül papatya | hale kale lake şelale makas taç köpek şut
+papatya: çiçek beyaz bahar bahçe gül lale | kapatma çikolata üzüm marul halı forma çatal ceket
+ağaç: yaprak dal kök meyve orman gövde meşe çam bahçe elma kiraz maymun | araç kayak balık sandalye kurabiye düğün kebap soğan
+meşe: ağaç palamut orman gövde çam yaprak | meme meze pantolon cüzdan sivrisinek flamingo motosiklet penguen
+çam: ağaç orman kozalak yılbaşı meşe yaprak | tam çay zam pastırma kirpi kanguru balık bant
+yaprak: ağaç dal yeşil sonbahar kök çiçek dolma | yapmak yapma toprak ördek at pusula çekiç simit
+dal: ağaç yaprak gövde kuş kök | dil mal dar denizaltı çita reçel oyun tatil
+kök: ağaç toprak bitki gövde dal yaprak | köy kek kör tramvay vişne tatlı horoz yarasa
+tohum: toprak bitki ekmek tarla fide çiçek ağaç | yorum forum doğum merdiven ceket fincan su tatil
+mantar: orman yağmur ağaç yemek yosun | miktar manzara kantar zürafa lama oyuncak konser kova
+yosun: deniz yeşil su göl mantar | yorum yoğun yoksun tavşan kaşık bilezik kraliçe ananas
+mercan: deniz resif balık okyanus dalmak | merak meydan muz ayva kazak hırka kış bebek
+buz: soğuk kış kar su donmak penguen | biz bul muz nar tenis domuz makas hazine
+ateş: yangın sıcak odun duman kor cehennem | atış ataş gazoz tabak motosiklet keçi marul defter
+duman: ateş yangın baca sigara gri | zaman cuma puan kral valiz tenis çekiç fil
+doktor: hemşire hastane ilaç hasta tedavi muayene cerrah sağlık tıp ameliyat | motor dekor elbise ördek salam katır güreş kayısı
+hemşire: doktor hastane hasta iğne bakım ilaç | tişört yunus hakem tereyağı portakal ayı sucuk ekmek
+öğretmen: okul öğrenci ders tahta sınıf | ayran eşek kral şövalye kurt koltuk baykuş lahana
+polis: karakol hırsız suç kelepçe güvenlik asker itfaiyeci | ofis polo sosis tava flüt limonata gergedan çaydanlık
+asker: ordu tüfek üniforma kışla savaş polis silah | ister şeker maske üzüm bıçak bilezik tatil roket
+itfaiyeci: yangın hortum araç su polis ambulans | çekiç papağan kalem soğan solucan mantı üzüm tilki
+pilot: uçak havaalanı kaptan gökyüzü kokpit | kilo bilet kilit reçel dut yelkenli balon ıstakoz
+şoför: araba direksiyon otobüs yol taksi | terlik zebra ayran sosis domuz sabun ıstakoz battaniye
+aşçı: yemek mutfak restoran tencere garson | aşı açı alçı salam trompet sürüngen tatlı böğürtlen
+garson: restoran tabak menü masa aşçı yemek | karbon karton pardon erik küpe dondurma maydanoz gömlek
+berber: saç tıraş makas ayna kuaför | beraber bebek benzer denizaltı roket tencere makarna gemi
+terzi: elbise dikmek iğne kumaş makas | geri terfi terazi fincan at köpek süt lama
+marangoz: ahşap tahta testere mobilya çekiç | patlıcan keçi kayık küpe vapur kivi ayna elbise
+demirci: demir çekiç ateş örs | seyirci battaniye bizon keman şeker limon gemi cüce
+kasap: et bıçak kıyma manav kebap | kadar kasım kısa şeytan domates tornavida dolma kağıt
+manav: meyve sebze pazar kasap bakkal | bana sanat sana eşek ayran manda müzik çivi
+çiftçi: tarla traktör toprak köy hasat | kalem deve tatil ayva soğan çorba dolma raket
+balıkçı: balık olta tekne deniz ağ | başlıklı barışçı sosis mont kavun pide tren tatlı
+avukat: mahkeme dava hakim savunma adalet | koşu halı geyik cüzdan yumurta bere aslan lahana
+hakim: mahkeme dava avukat karar adalet | hafif hekim pastırma forma salatalık kağıt bizon elma
+mühendis: proje bina makine hesap mimar | saat şarj yarasa koala kraliçe etek kahve kilit
+mimar: bina proje inşaat mühendis | milyar gitar minare hazine zürafa çita patlıcan çatal
+ressam: resim tablo fırça boya sanat | reklam karpuz mercimek bot solucan balon tereyağı güvercin
+yazar: kitap roman kalem şair | pazar yarar hazar tatlı zarf şeytan raket kupa
+şair: şiir kitap kalem dize yazar | dair düğün gemi resim tren kazak yatak mısır
+gazeteci: haber gazete mikrofon röportaj yazar | raket kartal keçi flüt fotoğraf uçak buzdolabı lamba
+sporcu: spor antrenman madalya yarış futbolcu | soru sorgu solcu kivi ayran katır salata şarap
+futbolcu: futbol top gol forma takım sporcu | su zindan karides salam tatlı kirpi çita tava
+şarkıcı: şarkı müzik konser mikrofon sahne müzisyen | bakıcı çarpıcı akıcı karnabahar muz merdiven hırka bere
+oyuncu: film dizi sahne rol sinema tiyatro oyun takım | boyunca onuncu çaydanlık kayısı leopar lamba para böcek
+dansçı: dans müzik sahne bale | şanslı kızartma havuç bayrak dizi kavun bilet şeytan
+müzisyen: müzik gitar piyano şarkı sahne şarkıcı | harita bot sosis at zindan pantolon tabak battaniye
+astronot: uzay roket ay gezegen yıldız | para kova kertenkele balık kraliçe kola goril davul
+temizlikçi: süpürge temizlik toz ev sabun | lamba tornavida tereyağı kurt küpe at erik para
+bahçıvan: bahçe çiçek ağaç sulamak çim | kanguru denizaltı raket telefon kedi top tramvay üzüm
+fırıncı: ekmek fırın un hamur simit | kırıcı cetvel peri şeytan hazine takvim melek gitar
+kuaför: saç makas fön boya berber | klasör koala horoz müzik uyku pantolon poğaça yüzük
+baş: kafa saç göz yüz burun ağrı | yaş beş boş taş denizaltı pusula gitar kamyon
+saç: tarak fırça berber kuaför boya kafa yüz baş fön | maç kaç sağ ördek eldiven korsan prens ayva
+göz: kirpik kaş gözlük bakmak yaş görmek yüz burun gözyaşı kafa | söz gaz göç göl kulaklık solucan kızartma lamba
+kulak: duymak küpe kulaklık ses göz burun yüz eşek tavşan | kuşak kurak sulak kertenkele lahmacun böğürtlen ayna fırça
+burun: koku nefes yüz koklamak göz kulak | uzun bugün buyrun düğün mısır para macun zebra
+ağız: dil diş dudak yemek konuşmak yüz burun | ağır pantolon ahududu fırın tava nane lokum fare
+dil: ağız tat konuşmak diş dudak | din dal fil kızartma böğürtlen boks lahana kedi
+diş: fırça macun ağız doktor ağrı dil dudak timsah | dış din bahar ekmek gömlek elma büyücü gözleme
+dudak: ruj ağız öpücük dil diş | uzak uçak duvar maymun kartal kaplan turp köpek
+yüz: göz burun ağız çene kulak ayna gülümseme maske | yaz yük düz elma motosiklet kanguru karınca şarj
+boyun: omuz kafa kolye baş atkı zürafa | oyun yoğun koyun ütü çamaşır erik pancar leylek
+omuz: kol boyun sırt çanta vücut | domuz otuz muz fare tatlı mercimek resim düğün
+kol: el dirsek omuz saat bilezik | yol gol bol sepet film erik pasta koala
+dirsek: kol el eklem diz vücut | dernek direkt girmek battaniye papağan ördek kavanoz kanguru
+el: parmak tırnak eldiven avuç kol | tel sel klavye salep tava karga ayna elbise
+parmak: el tırnak yüzük ayak vücut | para parlak varmak ayı koala kertenkele film kış
+tırnak: parmak el makas ayak vücut | ırak kırmak düğün bere salata penguen karga mango
+göğüs: kalp akciğer nefes karın sırt | görüş öğün kavanoz kahve böcek şarap reçel avokado
+karın: mide göbek yemek göğüs bel aç açlık | kadın yarın fırın bahar balon gemi hırka sivrisinek
+sırt: omurga omuz çanta bel vücut | sıra sert sırf kral merdiven davul gözleme ekran
+bel: sırt kemer karın kalça vücut | ben beş bol kereviz su top lama gergedan
+bacak: diz ayak kalça yürümek kol etek | ancak bucak tatil limonata salyangoz kertenkele madalya pusula
+diz: bacak eklem ayak dirsek vücut | biz siz fırın gazoz uçak film macun sabun
+ayak: ayakkabı çorap parmak topuk yürümek bacak terlik | bayrak kayak ayar atak ekmek zürafa kemer buzdolabı
+topuk: ayak ayakkabı parmak bacak vücut | çocuk toplum kopuk helva tavuk sürüngen pasta güvercin
+kalp: aşk atmak kan hastane akciğer beyin | kala kalıp kale keçi kamyon kertenkele nane şeftali
+akciğer: nefes oksijen göğüs kalp organ vücut | patlıcan sarma hazine trompet üzüm gol makas akrep
+beyin: akıl kafa düşünmek kalp vücut | besin beyan zeytin saz balık bisiklet kamyon kapı
+kan: kırmızı kalp yara kemik vücut | kaç kar yan baklava sarımsak halı kedi portakal
+kemik: iskelet kırık diş kas kan köpek | yemek komik kesik cadı baklava hırka flamingo dut
+deri: cilt yara kıl kas kemik kan | geri beri ders güvercin kurt gözlük poğaça akrep
+kas: spor güç vücut kemik deri kan | kaç kar örümcek turp tornavida yoğurt karınca tava
+gitar: tel müzik akor çalmak nota şarkı piyano keman davul saz | kitap iftar mimar havuç oyuncak uçak erik hapishane
+piyano: tuş müzik nota çalmak klavye konser gitar keman davul | ziyan pano kereviz taş yorgan kertenkele mağara yumurta
+keman: yay tel müzik orkestra çalmak nota gitar piyano davul | zaman hemen kalan klavye fare kaplan valiz akrep
+davul: ritim baget müzik vurmak orkestra gitar piyano keman | kabul dahil bavul pazar ıspanak klavye saat bahçe
+flüt: müzik üflemek nota nefes çalgı trompet gitar | çorba kayısı ayna kar vadi atkı fare turp
+saz: bağlama müzik tel çalgı gitar | söz siz yaz lale meşe otel tabak baş
+bağlama: saz müzik tel çalgı gitar | başlama sağlama baklava zürafa çamaşır istasyon dondurma sinema
+trompet: müzik üflemek nota çalgı orkestra flüt davul | kök ayna bizon balina göz bahçe şelale demirci
+futbol: top gol hakem stadyum forma basketbol maç takım oyuncu kale | şarap poğaça fırça bahçe ıspanak timsah manav otel
+basketbol: top pota maç takım oyuncu forma smaç futbol voleybol tenis spor | mağara vişne toprak lamba çiftlik çorap karın merdiven
+voleybol: top file maç takım smaç basketbol futbol tenis spor | öğretmen fincan kek tramvay portakal kaya baş pancar
+tenis: raket kort top maç file basketbol voleybol spor | yeni tesis gömlek anahtar yılan biber metro erik
+yüzme: havuz deniz mayo kulaç su spor | yüzde yüzden süzme pazar zebra köprü kasap lamba
+koşu: spor ayakkabı pist yarış maraton futbol | konu koyu komşu kafe ip eldiven çatal pilot
+boks: eldiven ring yumruk spor güreş | baklava astronot top bahçıvan marul yorgan bezelye nar
+güreş: spor minder yağlı rakip boks | göre güzel güneş ütü tramvay sandviç bilgisayar meydan
+okçuluk: ok yay hedef spor | kalem doktor orman ütü sandviç vapur mektup nehir
+kayak: kar dağ kış pist spor | kaçak ayak kazak kabak fırça garson mimar meydan
+şut: gol top futbol kale vurmak | mut but dut vişne kartal hamburger şimşek mercimek
+gol: futbol kale top şut maç | yol bol rol gül hastane fabrika at bıçak
+hakem: futbol düdük maç kart spor | haber harem yıldız şarkıcı yatak güvercin meşe pide
+forma: futbol takım numara spor | forum firma çorba sorma kağıt karnabahar gökyüzü mühendis
+kupa: şampiyon madalya ödül maç spor | kula kura kasaba bıçak kirpi merdiven helikopter marul
+madalya: şampiyon kupa ödül olimpiyat spor | göz lamba dolma soğan çimen lama kütüphane avokado
+raket: tenis kort top badminton spor | paket maket hırka kanguru kaz mühendis salatalık çiçek
+kral: kraliçe taç saray taht prens prenses aslan | ekran kural kal kebap mont ağaç solucan böcek
+kraliçe: kral taç saray taht prenses prens | kalite koltuk gazoz öğretmen vadi motosiklet turp lamba
+prens: prenses kral saray at masal kraliçe | renk arena pres lama lahmacun lahana karın penguen
+prenses: prens saray masal taç kral kraliçe | proses yüzük motosiklet ayna solucan çiftlik ütü pide
+şövalye: kılıç zırh at kale kral kalkan | arı bizon karın kar incir ananas otobüs dolma
+korsan: gemi hazine deniz kılıç bayrak harita | orman kurban borsa peynir hemşire sarımsak halı restoran
+hayalet: korku gece beyaz karanlık şeytan melek | hakaret adalet havale arı ayna güvercin kuaför pilav
+melek: cennet beyaz iyi şeytan peri hayalet | gelen meslek yelek arı hapishane ahududu şahin kedi
+şeytan: cehennem kötü boynuz melek cadı hayalet | beyan meydan zeytin kravat akrep pasta istasyon fasulye
+cüce: küçük masal kısa peri dev | yüce park simit çilek çiçek yılan papağan aşçı
+peri: masal sihir büyü cüce büyücü | geri beri veri bilet lahana gözleme hırka patates
+büyücü: büyü sihir cadı asa peri | büyükşehir sürücü bölücü garson reçel ağaç ateş böğürtlen
+cadı: büyü süpürge sihir büyücü peri | kadı köpek tornavida tost otobüs cami fırça dudak
+hazine: sandık altın korsan harita | makine hain hamile ayva bezelye ütü dondurma leylek
+harita: yol pusula ülke yön | hafta hatta hasta şemsiye silgi hapishane hırka tavşan
+pusula: yön harita kuzey gemi | usul goril şimşek şehir gökyüzü çorba roket pilav
+bayrak: ülke yarış direk kırmızı beyaz | bayan ayak pırasa köpek çekiç istasyon pilav lamba
+kılıç: şövalye kın savaş keskin kalkan silah | kalın kısım kırım kabak bira mont kilise market
+kalkan: şövalye kılıç savaş zırh | kalan balkan volkan köy buzdolabı bakkal yağmur kayısı
+kule: kale yüksek saray bina | kula köle kafe metro şemsiye hindi hakim kitap
+zindan: hapishane kale karanlık hücre | insan bundan ondan astronot bıçak ambulans su çorap
+taç: kral kraliçe altın prens | tam maç kaç bebek kayık yelkenli arı denizanası
+yaz: sıcak deniz tatil güneş plaj kış bahar sonbahar dondurma karpuz kavun mevsim | yaş yüz yan saz ayna mektup kasaba kulaklık
+kış: kar soğuk mont atkı kayak yaz bahar sonbahar ayı battaniye bere buz | kız dış kır marangoz oyuncu güvercin top çikolata
+bahar: çiçek yaz kış mevsim ilkbahar sonbahar | daha kadar buhar lahana hapishane mantar elbise ıstakoz
+sonbahar: yaprak mevsim kış yaz bahar | banka kaplan pide kola polis vişne çatal saat
+tatil: deniz otel yaz bavul plaj valiz | takip katil çatal tadil karga böğürtlen omuz ayna
+düğün: gelin damat dans müzik davet nişan evlilik | bütün düşük düşün çanta fırın dut yaprak köfte
+şarkı: müzik şarkıcı melodi söz konser radyo | karşı farklı fark çarşı makarna tereyağı aslan çiftlik
+konser: sahne şarkıcı müzik bilet seyirci şarkı | kanser konfor komiser havlu horoz nar goril salam
+resim: boya fırça ressam tablo kağıt | kesim mevsim rejim asker saat çekiç garson yunus
+fotoğraf: kamera çekmek albüm resim video | kamyon şoför müze bilgisayar bebek kalem pilot defter
+müzik: şarkı gitar piyano melodi nota konser dans flüt keman kulaklık orkestra radyo | minik fizik mercimek cüzdan çamaşır kayık yüzük bayrak
+film: sinema oyuncu yönetmen izlemek senaryo dizi | file filo domuz kale şahin panda telefon çay
+dizi: televizyon oyuncu bölüm sezon film | dişi marangoz yılan bayrak portakal goril pilav akrep
+oyun: oyuncak çocuk bilgisayar oynamak top oyuncu | koyun odun boyun ressam dağ saç güneş kavanoz
+kahvaltı: sabah yumurta çay peynir zeytin ekmek bal kahve reçel | kahverengi arı pasta deprem çatal kurt mimar tencere
+yemek: tabak çorba et pilav aşçı mutfak kahvaltı akşam aç ağız lokanta masa | bebek demek yedek kemik saat burun pantolon duman
+uyku: yatak yastık gece rüya uyumak uykulu yorgun | uydu liman sandalye çekiç patlıcan bavul meşe soğan

@@ -1,0 +1,46 @@
+# pipeline data, downloads, intermediate and exported tables
+data/
+export/
+*.npz
+*.npy
+*.f32
+*.u16
+*.i32
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+*.bz2
+*.gz
+*.tar
+*.xml
+
+# weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+weights/
+checkpoints/
+
+# logs
+*.log
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv*/
+venv/
+.env
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+node_modules/
