@@ -133,7 +133,7 @@ flowchart LR
    filtrelenmiş.
 2. **Aday çiftler.** Wikipedia co-occurrence (PPMI), LLM çağrışım listeleri, sözlük ilişkileri ve embedding
    komşuları. Hard negative olarak look-alike çiftler (kayak/kazak) ve rastgele çiftler eklenir.
-3. **Student.** Qwen3.5-9B teacher'ın "ilişkili mi?" etiketlerinden distillation ile eğitilen küçük bir two-tower
+3. **Student.** [Qwen3.5-9B](https://huggingface.co/cyankiwi/Qwen3.5-9B-AWQ-4bit) teacher'ın "ilişkili mi?" etiketlerinden distillation ile eğitilen küçük bir two-tower
    model. Tüm kelime çiftlerini skorlayıp her kelime için aday komşuları çıkarır.
 4. **Teacher doğrulaması.** Student'ın her kelime için ilk 120 komşusu (1.5M çift) teacher'a tekrar sorulur.
 5. **Dereceli notlar.** Teacher her çifti iki yönde 0–3 arası notlar: "B, A'nın kendi dünyasına doğrudan ait mi?"
@@ -144,8 +144,8 @@ flowchart LR
 7. **Calibration.** Skor, elle 0–3 notlanmış 1.3k çiftle yüzdeye çevrilir: güçlü bağ ~%95, net bağ ~%80, zayıf bağ
    eşiğin altında.
 
-**Zemberek ve lemma fastText.** Wikipedia metni Zemberek ile köklerine indirilir (`gecesi → gece`,
-`ağaçların → ağaç`), ardından subword'süz bir fastText eğitilir. Bu sayede çekimler aynı kelime sayılır ve yazımı
+**Zemberek ve lemma fastText.** Wikipedia metni [Zemberek](https://github.com/ahmetaa/zemberek-nlp) ile köklerine indirilir (`gecesi → gece`,
+`ağaçların → ağaç`), ardından subword'süz bir [fastText](https://github.com/facebookresearch/fastText) eğitilir. Bu sayede çekimler aynı kelime sayılır ve yazımı
 benzeyen kelimeler (`kayak / kazak`) birbirine yaklaşmaz. Aynı Zemberek tablosu kullanıcı girdisini de çözer:
 `dişleri → diş`, `agac → ağaç`.
 
@@ -214,15 +214,15 @@ projeye aittir.
 
 | kaynak | kullanım | lisans |
 |---|---|---|
-| Türkçe Wikipedia | co-occurrence, frekans, lemma fastText | CC BY-SA 4.0 |
-| Türkçe Vikisözlük | anlamlar, eş anlamlılar, collocation | CC BY-SA 4.0 |
-| KeNet (StarlangSoftware) | synonym ve hypernym ilişkileri | belirsiz: README CC BY-SA 4.0, `LICENSE` GPL-3.0 |
-| Zemberek NLP | kök bulma, ASCII yazım çözümü | Apache-2.0 |
-| fastText `cc.tr.300` | kelime listesi, feature'lar | CC BY-SA 3.0 |
-| OpenSubtitles frekans listesi (hermitdave) | frekans filtresi | CC BY-SA 4.0 |
-| mertemin/turkish-word-list | kelime listesi tabanı | belirtilmemiş, sadece indirilir |
-| Qwen3-Embedding-8B, Qwen3.5-9B | embedding, teacher | Apache-2.0 |
-| emrecan/bert-base-turkish-cased-mean-nli-stsb-tr | student feature'ları | model kartına bakın |
+| [Türkçe Wikipedia](https://dumps.wikimedia.org/trwiki/) | co-occurrence, frekans, lemma fastText | CC BY-SA 4.0 |
+| [Türkçe Vikisözlük](https://tr.wiktionary.org) | anlamlar, eş anlamlılar, collocation | CC BY-SA 4.0 |
+| [KeNet](https://github.com/StarlangSoftware/TurkishWordNet) | synonym ve hypernym ilişkileri | belirsiz: README CC BY-SA 4.0, `LICENSE` GPL-3.0 |
+| [Zemberek NLP](https://github.com/ahmetaa/zemberek-nlp) | kök bulma, ASCII yazım çözümü | Apache-2.0 |
+| [fastText `cc.tr.300`](https://fasttext.cc/docs/en/crawl-vectors.html) | kelime listesi, feature'lar | CC BY-SA 3.0 |
+| [OpenSubtitles frekans listesi](https://github.com/hermitdave/FrequencyWords) | frekans filtresi | CC BY-SA 4.0 |
+| [mertemin/turkish-word-list](https://github.com/mertemin/turkish-word-list) | kelime listesi tabanı | belirtilmemiş, sadece indirilir |
+| [Qwen3-Embedding-8B](https://huggingface.co/Qwen/Qwen3-Embedding-8B), [Qwen3.5-9B](https://huggingface.co/cyankiwi/Qwen3.5-9B-AWQ-4bit) | embedding, teacher | Apache-2.0 |
+| [emrecan/bert-base-turkish-cased-mean-nli-stsb-tr](https://huggingface.co/emrecan/bert-base-turkish-cased-mean-nli-stsb-tr) | student feature'ları | model kartına bakın |
 
 TDK Güncel Türkçe Sözlük açık lisanslı değil: bu repo onu indirmez ve dağıtmaz. `data/raw/gts.json` dosyasını
 kendiniz edinirseniz kullanılır, yoksa `05_build_dict.py --no-tdk` ile atlanır. Yayınlanan tabloda TDK metni
